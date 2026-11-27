@@ -3,7 +3,7 @@ dev = [
   "ansible-core",
   "ansible-runner>=2.4.3",
   "flake8>=7.3.0",
-  "pulp-glue>=0.29.2,<0.40",
+  "pulp-glue>=0.41.0,<0.43",
   "pulp-glue-deb>=0.3.0,<0.5",
   "pycodestyle>=2.14.0",
   "pylint>=4.0.6",
