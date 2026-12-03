@@ -27,6 +27,9 @@ jobs:
             ansible: "stable-2.21"
             image_tag: "nightly"
             lower_bounds: true
+          - python: "3.13"
+            ansible: "stable-2.22"
+            image_tag: "latest"
     steps:
       - uses: "actions/checkout@v7"
       - uses: "actions/cache@v6"

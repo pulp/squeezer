@@ -44,5 +44,5 @@ action_groups:
   - task
   - user
   - x509_cert_guard
-requires_ansible: '>=2.16.0,<2.22'
+requires_ansible: '>=2.16.0,<2.23'
 ...
