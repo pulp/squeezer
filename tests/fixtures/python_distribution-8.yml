@@ -11,7 +11,7 @@
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -30,45 +30,45 @@
                     "Vary": [
                         "Accept"
                     ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "X-Frame-Options": [
-                        "DENY"
-                    ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
-                    ],
                     "Correlation-ID": [
-                        "c13f378870e34433af2acb863e49418a"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
+                        "028c420605cf4615bb19abb384eb0247"
                     ],
                     "X-Content-Type-Options": [
                         "nosniff"
                     ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
                     "Content-Length": [
-                        "999"
+                        "1023"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
                     ],
                     "Server": [
                         "nginx/1.26.3"
                     ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:32:30 GMT"
+                    ],
                     "Referrer-Policy": [
                         "same-origin"
-                    ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "Date": [
-                        "Sat, 05 Sep 2026 08:26:16 GMT"
-                    ],
-                    "Connection": [
-                        "keep-alive"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/remotes/python/python/01a070a2-1c00-7c5a-8c56-390f2618f79d/\",\"prn\":\"prn:python.pythonremote:01a070a2-1c00-7c5a-8c56-390f2618f79d\",\"pulp_created\":\"2026-09-05T08:14:27.328719Z\",\"pulp_last_updated\":\"2026-09-05T08:14:27.328728Z\",\"name\":\"test_python_remote_pull_through\",\"url\":\"https://pypi.org\",\"pulp_labels\":{},\"policy\":\"on_demand\",\"hidden_fields\":[{\"name\":\"client_key\",\"is_set\":false},{\"name\":\"proxy_username\",\"is_set\":false},{\"name\":\"proxy_password\",\"is_set\":false},{\"name\":\"username\",\"is_set\":false},{\"name\":\"password\",\"is_set\":false}],\"ca_cert\":null,\"client_cert\":null,\"tls_validation\":true,\"proxy_url\":null,\"max_retries\":null,\"total_timeout\":null,\"connect_timeout\":null,\"sock_connect_timeout\":null,\"sock_read_timeout\":null,\"headers\":null,\"download_concurrency\":null,\"rate_limit\":null,\"includes\":[],\"excludes\":[],\"prereleases\":false,\"package_types\":[],\"keep_latest_packages\":0,\"exclude_platforms\":[],\"provenance\":false}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/remotes/python/python/01a25cb8-b1a0-706e-8297-fd2afb31a60f/\",\"prn\":\"prn:python.pythonremote:01a25cb8-b1a0-706e-8297-fd2afb31a60f\",\"pulp_created\":\"2026-12-09T21:32:17.697270Z\",\"pulp_last_updated\":\"2026-12-09T21:32:17.697277Z\",\"name\":\"test_python_remote_pull_through\",\"url\":\"https://pypi.org\",\"pulp_labels\":{},\"policy\":\"on_demand\",\"hidden_fields\":[{\"name\":\"client_key\",\"is_set\":false},{\"name\":\"proxy_username\",\"is_set\":false},{\"name\":\"proxy_password\",\"is_set\":false},{\"name\":\"username\",\"is_set\":false},{\"name\":\"password\",\"is_set\":false}],\"ca_cert\":null,\"client_cert\":null,\"tls_validation\":true,\"proxy_url\":null,\"max_retries\":null,\"total_timeout\":null,\"connect_timeout\":null,\"sock_connect_timeout\":null,\"sock_read_timeout\":null,\"headers\":null,\"download_concurrency\":null,\"rate_limit\":null,\"includes\":[],\"excludes\":[],\"prereleases\":false,\"package_types\":[],\"keep_latest_packages\":0,\"exclude_platforms\":[],\"provenance\":false,\"vulnerabilities\":false}]}"
                 }
             }
         },
@@ -82,7 +82,7 @@
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -91,7 +91,7 @@
                         "keep-alive"
                     ],
                     "Correlation-Id": [
-                        "c13f378870e34433af2acb863e49418a"
+                        "028c420605cf4615bb19abb384eb0247"
                     ]
                 }
             },
@@ -104,41 +104,41 @@
                     "Vary": [
                         "Accept"
                     ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "X-Frame-Options": [
-                        "DENY"
-                    ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
-                    ],
                     "Correlation-ID": [
-                        "c13f378870e34433af2acb863e49418a"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
+                        "028c420605cf4615bb19abb384eb0247"
                     ],
                     "X-Content-Type-Options": [
                         "nosniff"
                     ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
                     "Content-Length": [
                         "52"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
                     ],
                     "Server": [
                         "nginx/1.26.3"
                     ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:32:30 GMT"
+                    ],
                     "Referrer-Policy": [
                         "same-origin"
-                    ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "Date": [
-                        "Sat, 05 Sep 2026 08:26:16 GMT"
-                    ],
-                    "Connection": [
-                        "keep-alive"
                     ]
                 },
                 "body": {
@@ -150,13 +150,13 @@
             "request": {
                 "method": "POST",
                 "uri": "http://pulp.example.org/pulp/api/v3/distributions/python/pypi/",
-                "body": "{\"base_path\": \"pull_through_mirror\", \"remote\": \"/pulp/api/v3/remotes/python/python/01a070a2-1c00-7c5a-8c56-390f2618f79d/\", \"name\": \"test_python_distribution_pull_through\"}",
+                "body": "{\"base_path\": \"pull_through_mirror\", \"remote\": \"/pulp/api/v3/remotes/python/python/01a25cb8-b1a0-706e-8297-fd2afb31a60f/\", \"name\": \"test_python_distribution_pull_through\"}",
                 "headers": {
                     "User-Agent": [
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -165,7 +165,7 @@
                         "keep-alive"
                     ],
                     "Correlation-Id": [
-                        "c13f378870e34433af2acb863e49418a"
+                        "028c420605cf4615bb19abb384eb0247"
                     ],
                     "Content-Type": [
                         "application/json"
@@ -184,59 +184,59 @@
                     "Vary": [
                         "Accept"
                     ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "X-Frame-Options": [
-                        "DENY"
-                    ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
-                    ],
                     "Correlation-ID": [
-                        "c13f378870e34433af2acb863e49418a"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
+                        "028c420605cf4615bb19abb384eb0247"
                     ],
                     "X-Content-Type-Options": [
                         "nosniff"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
                     ],
                     "Content-Length": [
                         "67"
                     ],
-                    "Server": [
-                        "nginx/1.26.3"
-                    ],
-                    "Referrer-Policy": [
-                        "same-origin"
-                    ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "Date": [
-                        "Sat, 05 Sep 2026 08:26:16 GMT"
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
                     ],
                     "Connection": [
                         "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:32:30 GMT"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
                     ]
                 },
                 "body": {
-                    "string": "{\"task\":\"/pulp/api/v3/tasks/01a070ac-edc1-7300-804e-29380145f832/\"}"
+                    "string": "{\"task\":\"/pulp/api/v3/tasks/01a25cb8-e48b-75b5-87bd-0b6205421073/\"}"
                 }
             }
         },
         {
             "request": {
                 "method": "GET",
-                "uri": "http://pulp.example.org/pulp/api/v3/tasks/01a070ac-edc1-7300-804e-29380145f832/",
+                "uri": "http://pulp.example.org/pulp/api/v3/tasks/01a25cb8-e48b-75b5-87bd-0b6205421073/",
                 "body": null,
                 "headers": {
                     "User-Agent": [
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -245,7 +245,7 @@
                         "keep-alive"
                     ],
                     "Correlation-Id": [
-                        "c13f378870e34433af2acb863e49418a"
+                        "028c420605cf4615bb19abb384eb0247"
                     ]
                 }
             },
@@ -258,59 +258,59 @@
                     "Vary": [
                         "Accept"
                     ],
-                    "Allow": [
-                        "GET, PATCH, DELETE, HEAD, OPTIONS"
-                    ],
-                    "X-Frame-Options": [
-                        "DENY"
-                    ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
-                    ],
                     "Correlation-ID": [
-                        "c13f378870e34433af2acb863e49418a"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
+                        "028c420605cf4615bb19abb384eb0247"
                     ],
                     "X-Content-Type-Options": [
                         "nosniff"
                     ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
                     "Content-Length": [
-                        "900"
+                        "914"
+                    ],
+                    "Allow": [
+                        "GET, PATCH, DELETE, HEAD, OPTIONS"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
                     ],
                     "Server": [
                         "nginx/1.26.3"
                     ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:32:30 GMT"
+                    ],
                     "Referrer-Policy": [
                         "same-origin"
-                    ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "Date": [
-                        "Sat, 05 Sep 2026 08:26:16 GMT"
-                    ],
-                    "Connection": [
-                        "keep-alive"
                     ]
                 },
                 "body": {
-                    "string": "{\"pulp_href\":\"/pulp/api/v3/tasks/01a070ac-edc1-7300-804e-29380145f832/\",\"prn\":\"prn:core.task:01a070ac-edc1-7300-804e-29380145f832\",\"pulp_created\":\"2026-09-05T08:26:16.387046Z\",\"pulp_last_updated\":\"2026-09-05T08:26:16.385912Z\",\"state\":\"running\",\"name\":\"pulpcore.app.tasks.base.general_create\",\"logging_cid\":\"c13f378870e34433af2acb863e49418a\",\"created_by\":\"/pulp/api/v3/users/1/\",\"unblocked_at\":\"2026-09-05T08:26:16.395565Z\",\"started_at\":\"2026-09-05T08:26:16.416516Z\",\"finished_at\":null,\"error\":null,\"worker\":null,\"parent_task\":null,\"child_tasks\":[],\"task_group\":null,\"progress_reports\":[],\"created_resources\":[],\"created_resource_prns\":[],\"reserved_resources_record\":[\"pdrn:34516afa-579e-4dc0-b96a-0179e95d29c8:distribution.base_path\",\"shared:pdrn:34516afa-579e-4dc0-b96a-0179e95d29c8:distributions\",\"shared:prn:core.domain:34516afa-579e-4dc0-b96a-0179e95d29c8\"],\"result\":null,\"pulp_api_version\":\"v3\"}"
+                    "string": "{\"pulp_href\":\"/pulp/api/v3/tasks/01a25cb8-e48b-75b5-87bd-0b6205421073/\",\"prn\":\"prn:core.task:01a25cb8-e48b-75b5-87bd-0b6205421073\",\"pulp_created\":\"2026-12-09T21:32:30.732276Z\",\"pulp_last_updated\":\"2026-12-09T21:32:30.731423Z\",\"state\":\"running\",\"name\":\"pulpcore.app.tasks.base.general_create\",\"logging_cid\":\"028c420605cf4615bb19abb384eb0247\",\"created_by\":\"/pulp/api/v3/users/1/\",\"unblocked_at\":\"2026-12-09T21:32:30.738550Z\",\"started_at\":\"2026-12-09T21:32:30.755648Z\",\"finished_at\":null,\"error\":null,\"worker\":null,\"parent_task\":null,\"child_tasks\":[],\"task_group\":null,\"progress_reports\":[],\"created_resources\":[\"/pulp/api/v3/distributions/python/pypi/01a25cb8-e4f0-7467-b06b-479fb1125442/\"],\"created_resource_prns\":[\"prn:python.pythondistribution:01a25cb8-e4f0-7467-b06b-479fb1125442\"],\"reserved_resources_record\":[\"shared:prn:core.domain:6c4fcc42-d1db-4913-b6d0-0f1cc1904ab7\"],\"result\":null,\"pulp_api_version\":\"v3\"}"
                 }
             }
         },
         {
             "request": {
                 "method": "GET",
-                "uri": "http://pulp.example.org/pulp/api/v3/tasks/01a070ac-edc1-7300-804e-29380145f832/",
+                "uri": "http://pulp.example.org/pulp/api/v3/tasks/01a25cb8-e48b-75b5-87bd-0b6205421073/",
                 "body": null,
                 "headers": {
                     "User-Agent": [
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -319,7 +319,7 @@
                         "keep-alive"
                     ],
                     "Correlation-Id": [
-                        "c13f378870e34433af2acb863e49418a"
+                        "028c420605cf4615bb19abb384eb0247"
                     ]
                 }
             },
@@ -332,45 +332,45 @@
                     "Vary": [
                         "Accept"
                     ],
-                    "Allow": [
-                        "GET, PATCH, DELETE, HEAD, OPTIONS"
-                    ],
-                    "X-Frame-Options": [
-                        "DENY"
-                    ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
-                    ],
                     "Correlation-ID": [
-                        "c13f378870e34433af2acb863e49418a"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
+                        "028c420605cf4615bb19abb384eb0247"
                     ],
                     "X-Content-Type-Options": [
                         "nosniff"
                     ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
                     "Content-Length": [
-                        "1749"
+                        "1617"
+                    ],
+                    "Allow": [
+                        "GET, PATCH, DELETE, HEAD, OPTIONS"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
                     ],
                     "Server": [
                         "nginx/1.26.3"
                     ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:32:32 GMT"
+                    ],
                     "Referrer-Policy": [
                         "same-origin"
-                    ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "Date": [
-                        "Sat, 05 Sep 2026 08:26:17 GMT"
-                    ],
-                    "Connection": [
-                        "keep-alive"
                     ]
                 },
                 "body": {
-                    "string": "{\"pulp_href\":\"/pulp/api/v3/tasks/01a070ac-edc1-7300-804e-29380145f832/\",\"prn\":\"prn:core.task:01a070ac-edc1-7300-804e-29380145f832\",\"pulp_created\":\"2026-09-05T08:26:16.387046Z\",\"pulp_last_updated\":\"2026-09-05T08:26:16.385912Z\",\"state\":\"completed\",\"name\":\"pulpcore.app.tasks.base.general_create\",\"logging_cid\":\"c13f378870e34433af2acb863e49418a\",\"created_by\":\"/pulp/api/v3/users/1/\",\"unblocked_at\":\"2026-09-05T08:26:16.395565Z\",\"started_at\":\"2026-09-05T08:26:16.416516Z\",\"finished_at\":\"2026-09-05T08:26:16.620614Z\",\"error\":null,\"worker\":null,\"parent_task\":null,\"child_tasks\":[],\"task_group\":null,\"progress_reports\":[],\"created_resources\":[\"/pulp/api/v3/distributions/python/pypi/01a070ac-ee55-7dd6-9e73-b0795500bb17/\"],\"created_resource_prns\":[\"prn:python.pythondistribution:01a070ac-ee55-7dd6-9e73-b0795500bb17\"],\"reserved_resources_record\":[\"pdrn:34516afa-579e-4dc0-b96a-0179e95d29c8:distribution.base_path\",\"shared:pdrn:34516afa-579e-4dc0-b96a-0179e95d29c8:distributions\",\"shared:prn:core.domain:34516afa-579e-4dc0-b96a-0179e95d29c8\"],\"result\":{\"prn\":\"prn:python.pythondistribution:01a070ac-ee55-7dd6-9e73-b0795500bb17\",\"name\":\"test_python_distribution_pull_through\",\"hidden\":false,\"remote\":\"/pulp/api/v3/remotes/python/python/01a070a2-1c00-7c5a-8c56-390f2618f79d/\",\"base_url\":\"https://b118d6859fe9/pypi/pull_through_mirror/\",\"base_path\":\"pull_through_mirror\",\"pulp_href\":\"/pulp/api/v3/distributions/python/pypi/01a070ac-ee55-7dd6-9e73-b0795500bb17/\",\"repository\":null,\"publication\":null,\"pulp_labels\":{},\"pulp_created\":\"2026-09-05T08:26:16.533857Z\",\"allow_uploads\":true,\"content_guard\":null,\"content_guard_prn\":null,\"pulp_last_updated\":\"2026-09-05T08:26:16.533865Z\",\"repository_version\":null,\"no_content_change_since\":null},\"pulp_api_version\":\"v3\"}"
+                    "string": "{\"pulp_href\":\"/pulp/api/v3/tasks/01a25cb8-e48b-75b5-87bd-0b6205421073/\",\"prn\":\"prn:core.task:01a25cb8-e48b-75b5-87bd-0b6205421073\",\"pulp_created\":\"2026-12-09T21:32:30.732276Z\",\"pulp_last_updated\":\"2026-12-09T21:32:30.731423Z\",\"state\":\"completed\",\"name\":\"pulpcore.app.tasks.base.general_create\",\"logging_cid\":\"028c420605cf4615bb19abb384eb0247\",\"created_by\":\"/pulp/api/v3/users/1/\",\"unblocked_at\":\"2026-12-09T21:32:30.738550Z\",\"started_at\":\"2026-12-09T21:32:30.755648Z\",\"finished_at\":\"2026-12-09T21:32:30.908679Z\",\"error\":null,\"worker\":null,\"parent_task\":null,\"child_tasks\":[],\"task_group\":null,\"progress_reports\":[],\"created_resources\":[\"/pulp/api/v3/distributions/python/pypi/01a25cb8-e4f0-7467-b06b-479fb1125442/\"],\"created_resource_prns\":[\"prn:python.pythondistribution:01a25cb8-e4f0-7467-b06b-479fb1125442\"],\"reserved_resources_record\":[\"shared:prn:core.domain:6c4fcc42-d1db-4913-b6d0-0f1cc1904ab7\"],\"result\":{\"prn\":\"prn:python.pythondistribution:01a25cb8-e4f0-7467-b06b-479fb1125442\",\"name\":\"test_python_distribution_pull_through\",\"hidden\":false,\"remote\":\"/pulp/api/v3/remotes/python/python/01a25cb8-b1a0-706e-8297-fd2afb31a60f/\",\"base_url\":\"https://ec69e0b4c83b/pypi/pull_through_mirror/\",\"base_path\":\"pull_through_mirror\",\"pulp_href\":\"/pulp/api/v3/distributions/python/pypi/01a25cb8-e4f0-7467-b06b-479fb1125442/\",\"repository\":null,\"publication\":null,\"pulp_labels\":{},\"pulp_created\":\"2026-12-09T21:32:30.833656Z\",\"allow_uploads\":true,\"content_guard\":null,\"content_guard_prn\":null,\"pulp_last_updated\":\"2026-12-09T21:32:30.833662Z\",\"repository_version\":null,\"no_content_change_since\":null},\"pulp_api_version\":\"v3\"}"
                 }
             }
         }

@@ -27,14 +27,35 @@
                     "message": "OK"
                 },
                 "headers": {
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Correlation-ID": [
+                        "db7e5cc8ac5c48959063067656d0e27c"
+                    ],
                     "Content-Length": [
-                        "739"
+                        "786"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:31:51 GMT"
                     ],
                     "Connection": [
                         "keep-alive"
-                    ],
-                    "Vary": [
-                        "Accept"
                     ],
                     "X-Frame-Options": [
                         "DENY"
@@ -42,33 +63,12 @@
                     "Referrer-Policy": [
                         "same-origin"
                     ],
-                    "Correlation-ID": [
-                        "87a54a0d038249c581431cf2652af69d"
-                    ],
-                    "Server": [
-                        "nginx/1.22.1"
-                    ],
-                    "X-Content-Type-Options": [
-                        "nosniff"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
-                    ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
-                    ],
-                    "Date": [
-                        "Wed, 24 Jun 2026 15:08:33 GMT"
-                    ],
-                    "Content-Type": [
-                        "application/json"
+                    "Vary": [
+                        "Accept"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/file/file/019efa2c-def0-7fe2-8106-92d2195d5489/\",\"prn\":\"prn:file.filerepository:019efa2c-def0-7fe2-8106-92d2195d5489\",\"pulp_created\":\"2026-06-24T15:08:25.200639Z\",\"pulp_last_updated\":\"2026-06-24T15:08:29.967725Z\",\"versions_href\":\"/pulp/api/v3/repositories/file/file/019efa2c-def0-7fe2-8106-92d2195d5489/versions/\",\"pulp_labels\":{\"test_label\":\"1\"},\"latest_version_href\":\"/pulp/api/v3/repositories/file/file/019efa2c-def0-7fe2-8106-92d2195d5489/versions/0/\",\"name\":\"test_file_repository\",\"description\":\"repository created via ansible\",\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":true,\"manifest\":\"PULP_MANIFEST\"}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/file/file/01a25cb8-3356-7708-a36a-777dd346426c/\",\"prn\":\"prn:file.filerepository:01a25cb8-3356-7708-a36a-777dd346426c\",\"pulp_created\":\"2026-12-09T21:31:45.367178Z\",\"pulp_last_updated\":\"2026-12-09T21:31:49.511458Z\",\"versions_href\":\"/pulp/api/v3/repositories/file/file/01a25cb8-3356-7708-a36a-777dd346426c/versions/\",\"pulp_labels\":{\"test_label\":\"1\"},\"latest_version_href\":\"/pulp/api/v3/repositories/file/file/01a25cb8-3356-7708-a36a-777dd346426c/versions/0/\",\"name\":\"test_file_repository\",\"description\":\"repository created via ansible\",\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":true,\"manifest\":\"PULP_MANIFEST\",\"sha256sums\":\"disabled\",\"last_sync_details\":{}}]}"
                 }
             }
         }

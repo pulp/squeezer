@@ -1,98 +1,156 @@
-interactions:
-- request:
-    body: '{}'
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '2'
-      Content-Type:
-      - application/json
-      User-Agent:
-      - Squeezer/0.0.14-dev
-    method: POST
-    uri: http://pulp.example.org/pulp/api/v3/orphans/cleanup/
-  response:
-    body:
-      string: '{"task":"/pulp/api/v3/tasks/95769ed4-183e-402b-b893-e58e8226deb1/"}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - POST, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '67'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - 0cfd9bc4b3e04b49abb95bd2ed3b638a
-      Date:
-      - Mon, 03 Apr 2023 08:46:30 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.14.1
-      Vary:
-      - Accept, Cookie
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 202
-      message: Accepted
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Correlation-ID:
-      - 0cfd9bc4b3e04b49abb95bd2ed3b638a
-      User-Agent:
-      - Squeezer/0.0.14-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/tasks/95769ed4-183e-402b-b893-e58e8226deb1/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/tasks/95769ed4-183e-402b-b893-e58e8226deb1/","pulp_created":"2023-04-03T08:46:30.700060Z","state":"completed","name":"pulpcore.app.tasks.orphan.orphan_cleanup","logging_cid":"0cfd9bc4b3e04b49abb95bd2ed3b638a","started_at":"2023-04-03T08:46:30.725439Z","finished_at":"2023-04-03T08:46:30.745788Z","error":null,"worker":"/pulp/api/v3/workers/338d8ae9-b635-42f0-87d9-52a85af27cee/","parent_task":null,"child_tasks":[],"task_group":null,"progress_reports":[{"message":"Clean
-        up orphan Content","code":"clean-up.content","state":"completed","total":0,"done":0,"suffix":null},{"message":"Clean
-        up orphan Artifacts","code":"clean-up.content","state":"completed","total":0,"done":0,"suffix":null}],"created_resources":[],"reserved_resources_record":["/api/v3/orphans/cleanup/"]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '797'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - 0cfd9bc4b3e04b49abb95bd2ed3b638a
-      Date:
-      - Mon, 03 Apr 2023 08:46:30 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.14.1
-      Vary:
-      - Accept, Cookie
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-version: 1
+{
+    "version": 1,
+    "interactions": [
+        {
+            "request": {
+                "method": "POST",
+                "uri": "http://pulp.example.org/pulp/api/v3/orphans/cleanup/",
+                "body": "{}",
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Content-Length": [
+                        "2"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 202,
+                    "message": "Accepted"
+                },
+                "headers": {
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Correlation-ID": [
+                        "9cc52e52ff824c0c9d1242192c58bf54"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Allow": [
+                        "POST, OPTIONS"
+                    ],
+                    "Content-Length": [
+                        "67"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:30:46 GMT"
+                    ]
+                },
+                "body": {
+                    "string": "{\"task\":\"/pulp/api/v3/tasks/01a25cb7-4bc3-7073-a0f0-103ca7e85b69/\"}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/tasks/01a25cb7-4bc3-7073-a0f0-103ca7e85b69/",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "9cc52e52ff824c0c9d1242192c58bf54"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Correlation-ID": [
+                        "9cc52e52ff824c0c9d1242192c58bf54"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Allow": [
+                        "GET, PATCH, DELETE, HEAD, OPTIONS"
+                    ],
+                    "Content-Length": [
+                        "1086"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:30:46 GMT"
+                    ]
+                },
+                "body": {
+                    "string": "{\"pulp_href\":\"/pulp/api/v3/tasks/01a25cb7-4bc3-7073-a0f0-103ca7e85b69/\",\"prn\":\"prn:core.task:01a25cb7-4bc3-7073-a0f0-103ca7e85b69\",\"pulp_created\":\"2026-12-09T21:30:46.084754Z\",\"pulp_last_updated\":\"2026-12-09T21:30:46.083566Z\",\"state\":\"completed\",\"name\":\"pulpcore.app.tasks.orphan.orphan_cleanup\",\"logging_cid\":\"9cc52e52ff824c0c9d1242192c58bf54\",\"created_by\":\"/pulp/api/v3/users/1/\",\"unblocked_at\":\"2026-12-09T21:30:46.093114Z\",\"started_at\":\"2026-12-09T21:30:46.111735Z\",\"finished_at\":\"2026-12-09T21:30:46.211984Z\",\"error\":null,\"worker\":null,\"parent_task\":null,\"child_tasks\":[],\"task_group\":null,\"progress_reports\":[{\"message\":\"Clean up orphan Content\",\"code\":\"clean-up.content\",\"state\":\"completed\",\"total\":0,\"done\":0,\"suffix\":null},{\"message\":\"Clean up orphan Artifacts\",\"code\":\"clean-up.artifacts\",\"state\":\"completed\",\"total\":0,\"done\":0,\"suffix\":null}],\"created_resources\":[],\"created_resource_prns\":[],\"reserved_resources_record\":[\"pdrn:6c4fcc42-d1db-4913-b6d0-0f1cc1904ab7:orphans\",\"shared:prn:core.domain:6c4fcc42-d1db-4913-b6d0-0f1cc1904ab7\"],\"result\":null,\"pulp_api_version\":\"v3\"}"
+                }
+            }
+        }
+    ]
+}

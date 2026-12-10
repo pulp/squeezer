@@ -11,7 +11,7 @@
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -27,48 +27,48 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Correlation-ID": [
-                        "36c588ace914446394688d95e27456ae"
+                    "X-Content-Type-Options": [
+                        "nosniff"
                     ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "Date": [
-                        "Sat, 05 Sep 2026 08:26:15 GMT"
-                    ],
-                    "Server": [
-                        "nginx/1.26.3"
-                    ],
-                    "Vary": [
-                        "Accept"
+                    "Content-Length": [
+                        "1023"
                     ],
                     "Cross-Origin-Opener-Policy": [
                         "same-origin"
                     ],
-                    "X-Content-Type-Options": [
-                        "nosniff"
-                    ],
-                    "Connection": [
-                        "keep-alive"
+                    "Content-Type": [
+                        "application/json"
                     ],
                     "Referrer-Policy": [
                         "same-origin"
                     ],
-                    "Content-Length": [
-                        "999"
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Correlation-ID": [
+                        "69b61fc62f7d4b8da6dedcbb30c0908e"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:32:29 GMT"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
                     ],
                     "Access-Control-Expose-Headers": [
                         "Correlation-ID"
                     ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "X-Frame-Options": [
-                        "DENY"
+                    "Connection": [
+                        "keep-alive"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/remotes/python/python/01a070a2-1c00-7c5a-8c56-390f2618f79d/\",\"prn\":\"prn:python.pythonremote:01a070a2-1c00-7c5a-8c56-390f2618f79d\",\"pulp_created\":\"2026-09-05T08:14:27.328719Z\",\"pulp_last_updated\":\"2026-09-05T08:14:27.328728Z\",\"name\":\"test_python_remote_pull_through\",\"url\":\"https://pypi.org\",\"pulp_labels\":{},\"policy\":\"on_demand\",\"hidden_fields\":[{\"name\":\"client_key\",\"is_set\":false},{\"name\":\"proxy_username\",\"is_set\":false},{\"name\":\"proxy_password\",\"is_set\":false},{\"name\":\"username\",\"is_set\":false},{\"name\":\"password\",\"is_set\":false}],\"ca_cert\":null,\"client_cert\":null,\"tls_validation\":true,\"proxy_url\":null,\"max_retries\":null,\"total_timeout\":null,\"connect_timeout\":null,\"sock_connect_timeout\":null,\"sock_read_timeout\":null,\"headers\":null,\"download_concurrency\":null,\"rate_limit\":null,\"includes\":[],\"excludes\":[],\"prereleases\":false,\"package_types\":[],\"keep_latest_packages\":0,\"exclude_platforms\":[],\"provenance\":false}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/remotes/python/python/01a25cb8-b1a0-706e-8297-fd2afb31a60f/\",\"prn\":\"prn:python.pythonremote:01a25cb8-b1a0-706e-8297-fd2afb31a60f\",\"pulp_created\":\"2026-12-09T21:32:17.697270Z\",\"pulp_last_updated\":\"2026-12-09T21:32:17.697277Z\",\"name\":\"test_python_remote_pull_through\",\"url\":\"https://pypi.org\",\"pulp_labels\":{},\"policy\":\"on_demand\",\"hidden_fields\":[{\"name\":\"client_key\",\"is_set\":false},{\"name\":\"proxy_username\",\"is_set\":false},{\"name\":\"proxy_password\",\"is_set\":false},{\"name\":\"username\",\"is_set\":false},{\"name\":\"password\",\"is_set\":false}],\"ca_cert\":null,\"client_cert\":null,\"tls_validation\":true,\"proxy_url\":null,\"max_retries\":null,\"total_timeout\":null,\"connect_timeout\":null,\"sock_connect_timeout\":null,\"sock_read_timeout\":null,\"headers\":null,\"download_concurrency\":null,\"rate_limit\":null,\"includes\":[],\"excludes\":[],\"prereleases\":false,\"package_types\":[],\"keep_latest_packages\":0,\"exclude_platforms\":[],\"provenance\":false,\"vulnerabilities\":false}]}"
                 }
             }
         }

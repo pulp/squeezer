@@ -1,48 +1,76 @@
-interactions:
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      User-Agent:
-      - Squeezer/0.0.14-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/distributions/ansible/ansible/?name=test_ansible_distribution&offset=0&limit=1
-  response:
-    body:
-      string: '{"count":1,"next":null,"previous":null,"results":[{"pulp_href":"/pulp/api/v3/distributions/ansible/ansible/018b7205-c835-7440-8042-29649b11a881/","pulp_created":"2023-10-27T16:44:23.478102Z","base_path":"test_ansible_base_path","content_guard":"/pulp/api/v3/contentguards/certguard/x509/018b7205-b458-7c70-9782-f47a6b17f87c/","name":"test_ansible_distribution","repository":"/pulp/api/v3/repositories/ansible/ansible/018b7205-9e11-7dcf-9693-931c475a2bf1/","repository_version":null,"client_url":"https://c8b4dcdca1bc/pulp_ansible/galaxy/test_ansible_base_path/","pulp_labels":{}}]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, POST, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '581'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - cd7c051e43d244f19860f4210f597387
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Fri, 27 Oct 2023 16:44:25 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-version: 1
+{
+    "version": 1,
+    "interactions": [
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/distributions/ansible/ansible/?name=test_ansible_distribution&offset=0&limit=1",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-ID": [
+                        "7ea594b6f6494673a58fb356cc3f26a3"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Content-Length": [
+                        "841"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:26:28 GMT"
+                    ]
+                },
+                "body": {
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/distributions/ansible/ansible/01a25cb3-5317-702d-8ab8-51c1d7f4fbd1/\",\"prn\":\"prn:ansible.ansibledistribution:01a25cb3-5317-702d-8ab8-51c1d7f4fbd1\",\"pulp_created\":\"2026-12-09T21:26:25.816372Z\",\"pulp_last_updated\":\"2026-12-09T21:26:25.816379Z\",\"base_path\":\"test_ansible_base_path\",\"content_guard\":\"/pulp/api/v3/contentguards/certguard/x509/01a25cb3-4b5b-7682-86e2-1893bf5601f9/\",\"content_guard_prn\":\"prn:certguard.x509certguard:01a25cb3-4b5b-7682-86e2-1893bf5601f9\",\"no_content_change_since\":null,\"hidden\":false,\"pulp_labels\":{},\"name\":\"test_ansible_distribution\",\"repository\":\"/pulp/api/v3/repositories/ansible/ansible/01a25cb3-2f90-7534-baa0-a12fdff5f96c/\",\"repository_version\":null,\"client_url\":\"https://ec69e0b4c83b/pulp_ansible/galaxy/test_ansible_base_path/\"}]}"
+                }
+            }
+        }
+    ]
+}

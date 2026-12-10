@@ -11,7 +11,7 @@
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -27,62 +27,62 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
                     ],
-                    "X-Frame-Options": [
-                        "DENY"
+                    "Correlation-ID": [
+                        "7c50d40f1cb1434aae205dad7f463467"
                     ],
                     "Allow": [
                         "GET, POST, HEAD, OPTIONS"
                     ],
-                    "Vary": [
-                        "Accept"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
-                    ],
                     "Content-Type": [
                         "application/json"
                     ],
-                    "Server": [
-                        "nginx/1.22.1"
+                    "Vary": [
+                        "Accept"
                     ],
-                    "Content-Length": [
-                        "946"
+                    "Connection": [
+                        "keep-alive"
                     ],
-                    "Referrer-Policy": [
+                    "Cross-Origin-Opener-Policy": [
                         "same-origin"
                     ],
-                    "Correlation-ID": [
-                        "4423349c6a944a2caec8131f7915392d"
+                    "Content-Length": [
+                        "964"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:34:08 GMT"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
                     ],
                     "X-Content-Type-Options": [
                         "nosniff"
                     ],
-                    "Date": [
-                        "Mon, 24 Aug 2026 09:21:09 GMT"
+                    "X-Frame-Options": [
+                        "DENY"
                     ],
-                    "Connection": [
-                        "keep-alive"
+                    "Referrer-Policy": [
+                        "same-origin"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/rpm/rpm/01a03312-acde-72a7-9ef5-e2386f82d144/\",\"prn\":\"prn:rpm.rpmrepository:01a03312-acde-72a7-9ef5-e2386f82d144\",\"pulp_created\":\"2026-08-24T09:20:57.055042Z\",\"pulp_last_updated\":\"2026-08-24T09:21:08.139151Z\",\"versions_href\":\"/pulp/api/v3/repositories/rpm/rpm/01a03312-acde-72a7-9ef5-e2386f82d144/versions/\",\"pulp_labels\":{},\"latest_version_href\":\"/pulp/api/v3/repositories/rpm/rpm/01a03312-acde-72a7-9ef5-e2386f82d144/versions/2/\",\"name\":\"test_rpm_repository2\",\"description\":null,\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":false,\"metadata_signing_service\":null,\"package_signing_service\":null,\"package_signing_fingerprint\":null,\"retain_package_versions\":0,\"checksum_type\":null,\"metadata_checksum_type\":null,\"package_checksum_type\":null,\"sqlite_metadata\":false,\"repo_config\":{},\"compression_type\":null,\"layout\":null}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/rpm/rpm/01a25cba-3bce-7013-92b5-4f97b019be5c/\",\"prn\":\"prn:rpm.rpmrepository:01a25cba-3bce-7013-92b5-4f97b019be5c\",\"pulp_created\":\"2026-12-09T21:33:58.606636Z\",\"pulp_last_updated\":\"2026-12-09T21:34:06.799651Z\",\"versions_href\":\"/pulp/api/v3/repositories/rpm/rpm/01a25cba-3bce-7013-92b5-4f97b019be5c/versions/\",\"pulp_labels\":{},\"latest_version_href\":\"/pulp/api/v3/repositories/rpm/rpm/01a25cba-3bce-7013-92b5-4f97b019be5c/versions/2/\",\"name\":\"test_rpm_repository2\",\"description\":null,\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":false,\"metadata_signing_service\":null,\"package_signing_service\":null,\"package_signing_fingerprint\":null,\"retain_package_versions\":0,\"checksum_type\":null,\"metadata_checksum_type\":null,\"package_checksum_type\":null,\"sqlite_metadata\":false,\"repo_config\":{},\"compression_type\":null,\"layout\":null,\"osv_config\":null}]}"
                 }
             }
         },
         {
             "request": {
                 "method": "GET",
-                "uri": "http://pulp.example.org/pulp/api/v3/content/rpm/packages/?repository_version=%2Fpulp%2Fapi%2Fv3%2Frepositories%2Frpm%2Frpm%2F01a03312-acde-72a7-9ef5-e2386f82d144%2Fversions%2F2%2F&offset=0&limit=1000",
+                "uri": "http://pulp.example.org/pulp/api/v3/content/rpm/packages/?repository_version=%2Fpulp%2Fapi%2Fv3%2Frepositories%2Frpm%2Frpm%2F01a25cba-3bce-7013-92b5-4f97b019be5c%2Fversions%2F2%2F&offset=0&limit=1000",
                 "body": null,
                 "headers": {
                     "User-Agent": [
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -91,7 +91,7 @@
                         "keep-alive"
                     ],
                     "Correlation-Id": [
-                        "4423349c6a944a2caec8131f7915392d"
+                        "7c50d40f1cb1434aae205dad7f463467"
                     ]
                 }
             },
@@ -101,44 +101,44 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
                     ],
-                    "X-Frame-Options": [
-                        "DENY"
+                    "Correlation-ID": [
+                        "7c50d40f1cb1434aae205dad7f463467"
                     ],
                     "Allow": [
                         "GET, POST, HEAD, OPTIONS"
                     ],
-                    "Vary": [
-                        "Accept"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
-                    ],
                     "Content-Type": [
                         "application/json"
                     ],
-                    "Server": [
-                        "nginx/1.22.1"
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
                     ],
                     "Content-Length": [
                         "52"
                     ],
-                    "Referrer-Policy": [
-                        "same-origin"
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:34:08 GMT"
                     ],
-                    "Correlation-ID": [
-                        "4423349c6a944a2caec8131f7915392d"
+                    "Server": [
+                        "nginx/1.26.3"
                     ],
                     "X-Content-Type-Options": [
                         "nosniff"
                     ],
-                    "Date": [
-                        "Mon, 24 Aug 2026 09:21:09 GMT"
+                    "X-Frame-Options": [
+                        "DENY"
                     ],
-                    "Connection": [
-                        "keep-alive"
+                    "Referrer-Policy": [
+                        "same-origin"
                     ]
                 },
                 "body": {

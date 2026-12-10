@@ -1,48 +1,76 @@
-interactions:
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      User-Agent:
-      - Squeezer/0.0.17-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/content/ansible/roles/?offset=0&limit=1000
-  response:
-    body:
-      string: '{"count":1,"next":null,"previous":null,"results":[{"pulp_href":"/pulp/api/v3/content/ansible/roles/0191990c-8d8a-7e5e-a311-a9d7fdf6cc99/","pulp_created":"2024-08-28T12:53:42.411094Z","artifact":"/pulp/api/v3/artifacts/0191990c-7750-7405-978a-9a226083d3e7/","pulp_last_updated":"2024-08-28T12:53:42.411115Z","version":"0.0.0","name":"test_ansible_role","namespace":"test_namespace"}]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, POST, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '383'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - 0e432dd744a347a9a4b86c318bd77b30
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Wed, 28 Aug 2024 12:53:44 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-version: 1
+{
+    "version": 1,
+    "interactions": [
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/content/ansible/roles/?offset=0&limit=1000",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Length": [
+                        "481"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Correlation-ID": [
+                        "41559080cc5f4579aaa2593821c74cf3"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:27:08 GMT"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ]
+                },
+                "body": {
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_labels\":{},\"prn\":\"prn:ansible.role:01a25cb3-f4d7-77a4-8077-548989c8c3e8\",\"pulp_last_updated\":\"2026-12-09T21:27:07.223879Z\",\"vuln_report\":null,\"pulp_href\":\"/pulp/api/v3/content/ansible/roles/01a25cb3-f4d7-77a4-8077-548989c8c3e8/\",\"artifact\":\"/pulp/api/v3/artifacts/01a25cb3-edad-7343-963c-fb623aaec06b/\",\"pulp_created\":\"2026-12-09T21:27:07.223872Z\",\"version\":\"0.0.0\",\"name\":\"test_ansible_role\",\"namespace\":\"test_namespace\"}]}"
+                }
+            }
+        }
+    ]
+}

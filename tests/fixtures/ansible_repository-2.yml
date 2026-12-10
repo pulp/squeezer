@@ -1,197 +1,230 @@
-interactions:
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      User-Agent:
-      - Squeezer/0.0.17-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/repositories/ansible/ansible/?name=test_ansible_repository&offset=0&limit=1
-  response:
-    body:
-      string: '{"count":1,"next":null,"previous":null,"results":[{"pulp_href":"/pulp/api/v3/repositories/ansible/ansible/01919913-7d12-73b9-a099-c8f8e57b072f/","pulp_created":"2024-08-28T13:01:16.946819Z","pulp_last_updated":"2024-08-28T13:01:16.951402Z","versions_href":"/pulp/api/v3/repositories/ansible/ansible/01919913-7d12-73b9-a099-c8f8e57b072f/versions/","pulp_labels":{},"latest_version_href":"/pulp/api/v3/repositories/ansible/ansible/01919913-7d12-73b9-a099-c8f8e57b072f/versions/0/","name":"test_ansible_repository","description":null,"retain_repo_versions":null,"remote":null,"last_synced_metadata_time":null,"gpgkey":null,"last_sync_task":null,"private":false}]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, POST, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '660'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - 5f03b95951794aab87eb3a388b286ce0
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Wed, 28 Aug 2024 13:01:17 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: '{"description": "repository created via ansible"}'
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '49'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - 5f03b95951794aab87eb3a388b286ce0
-      User-Agent:
-      - Squeezer/0.0.17-dev
-    method: PATCH
-    uri: http://pulp.example.org/pulp/api/v3/repositories/ansible/ansible/01919913-7d12-73b9-a099-c8f8e57b072f/
-  response:
-    body:
-      string: '{"task":"/pulp/api/v3/tasks/01919913-80a4-75b0-b8f6-e8c2c38d411c/"}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PUT, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '67'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - 5f03b95951794aab87eb3a388b286ce0
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Wed, 28 Aug 2024 13:01:17 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 202
-      message: Accepted
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Correlation-ID:
-      - 5f03b95951794aab87eb3a388b286ce0
-      User-Agent:
-      - Squeezer/0.0.17-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/tasks/01919913-80a4-75b0-b8f6-e8c2c38d411c/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/tasks/01919913-80a4-75b0-b8f6-e8c2c38d411c/","pulp_created":"2024-08-28T13:01:17.861051Z","pulp_last_updated":"2024-08-28T13:01:17.861062Z","state":"completed","name":"pulpcore.app.tasks.base.general_update","logging_cid":"5f03b95951794aab87eb3a388b286ce0","created_by":"/pulp/api/v3/users/1/","unblocked_at":"2024-08-28T13:01:17.869563Z","started_at":"2024-08-28T13:01:17.870450Z","finished_at":"2024-08-28T13:01:17.876205Z","error":null,"worker":null,"parent_task":null,"child_tasks":[],"task_group":null,"progress_reports":[],"created_resources":[],"reserved_resources_record":["prn:ansible.ansiblerepository:01919913-7d12-73b9-a099-c8f8e57b072f","shared:prn:core.domain:019192cc-cf85-7342-bd0e-2c2a7d3a272e"]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '740'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - 5f03b95951794aab87eb3a388b286ce0
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Wed, 28 Aug 2024 13:01:18 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Correlation-ID:
-      - 5f03b95951794aab87eb3a388b286ce0
-      User-Agent:
-      - Squeezer/0.0.17-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/repositories/ansible/ansible/01919913-7d12-73b9-a099-c8f8e57b072f/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/repositories/ansible/ansible/01919913-7d12-73b9-a099-c8f8e57b072f/","pulp_created":"2024-08-28T13:01:16.946819Z","pulp_last_updated":"2024-08-28T13:01:17.874074Z","versions_href":"/pulp/api/v3/repositories/ansible/ansible/01919913-7d12-73b9-a099-c8f8e57b072f/versions/","pulp_labels":{},"latest_version_href":"/pulp/api/v3/repositories/ansible/ansible/01919913-7d12-73b9-a099-c8f8e57b072f/versions/0/","name":"test_ansible_repository","description":"repository
-        created via ansible","retain_repo_versions":null,"remote":null,"last_synced_metadata_time":null,"gpgkey":null,"last_sync_task":null,"private":false}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PUT, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '636'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - 5f03b95951794aab87eb3a388b286ce0
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Wed, 28 Aug 2024 13:01:18 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-version: 1
+{
+    "version": 1,
+    "interactions": [
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/repositories/ansible/ansible/?name=test_ansible_repository&offset=0&limit=1",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Correlation-ID": [
+                        "bcbc962f63ab4f28bb101273c3b75404"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Content-Length": [
+                        "761"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:26:56 GMT"
+                    ]
+                },
+                "body": {
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/ansible/ansible/01a25cb3-c5ca-71eb-8a81-87c9d7aebf0b/\",\"prn\":\"prn:ansible.ansiblerepository:01a25cb3-c5ca-71eb-8a81-87c9d7aebf0b\",\"pulp_created\":\"2026-12-09T21:26:55.178574Z\",\"pulp_last_updated\":\"2026-12-09T21:26:55.180844Z\",\"versions_href\":\"/pulp/api/v3/repositories/ansible/ansible/01a25cb3-c5ca-71eb-8a81-87c9d7aebf0b/versions/\",\"pulp_labels\":{},\"latest_version_href\":\"/pulp/api/v3/repositories/ansible/ansible/01a25cb3-c5ca-71eb-8a81-87c9d7aebf0b/versions/0/\",\"name\":\"test_ansible_repository\",\"description\":null,\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"last_synced_metadata_time\":null,\"gpgkey\":null,\"last_sync_task\":null,\"private\":false}]}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "PATCH",
+                "uri": "http://pulp.example.org/pulp/api/v3/repositories/ansible/ansible/01a25cb3-c5ca-71eb-8a81-87c9d7aebf0b/",
+                "body": "{\"description\": \"repository created via ansible\"}",
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "bcbc962f63ab4f28bb101273c3b75404"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Content-Length": [
+                        "49"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 202,
+                    "message": "Accepted"
+                },
+                "headers": {
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Allow": [
+                        "GET, PUT, PATCH, DELETE, HEAD, OPTIONS"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Correlation-ID": [
+                        "bcbc962f63ab4f28bb101273c3b75404"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Content-Length": [
+                        "67"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:26:56 GMT"
+                    ]
+                },
+                "body": {
+                    "string": "{\"task\":\"/pulp/api/v3/tasks/01a25cb3-caf6-73e4-b6e0-79f6e374f45d/\"}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/tasks/01a25cb3-caf6-73e4-b6e0-79f6e374f45d/",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "bcbc962f63ab4f28bb101273c3b75404"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Allow": [
+                        "GET, PATCH, DELETE, HEAD, OPTIONS"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Correlation-ID": [
+                        "bcbc962f63ab4f28bb101273c3b75404"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Content-Length": [
+                        "1598"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:26:56 GMT"
+                    ]
+                },
+                "body": {
+                    "string": "{\"pulp_href\":\"/pulp/api/v3/tasks/01a25cb3-caf6-73e4-b6e0-79f6e374f45d/\",\"prn\":\"prn:core.task:01a25cb3-caf6-73e4-b6e0-79f6e374f45d\",\"pulp_created\":\"2026-12-09T21:26:56.503529Z\",\"pulp_last_updated\":\"2026-12-09T21:26:56.502335Z\",\"state\":\"completed\",\"name\":\"pulpcore.app.tasks.base.ageneral_update\",\"logging_cid\":\"bcbc962f63ab4f28bb101273c3b75404\",\"created_by\":\"/pulp/api/v3/users/1/\",\"unblocked_at\":\"2026-12-09T21:26:56.511782Z\",\"started_at\":\"2026-12-09T21:26:56.514866Z\",\"finished_at\":\"2026-12-09T21:26:56.519897Z\",\"error\":null,\"worker\":null,\"parent_task\":null,\"child_tasks\":[],\"task_group\":null,\"progress_reports\":[],\"created_resources\":[],\"created_resource_prns\":[],\"reserved_resources_record\":[\"prn:ansible.ansiblerepository:01a25cb3-c5ca-71eb-8a81-87c9d7aebf0b\",\"shared:prn:core.domain:6c4fcc42-d1db-4913-b6d0-0f1cc1904ab7\"],\"result\":{\"prn\":\"prn:ansible.ansiblerepository:01a25cb3-c5ca-71eb-8a81-87c9d7aebf0b\",\"name\":\"test_ansible_repository\",\"gpgkey\":null,\"remote\":null,\"private\":false,\"pulp_href\":\"/pulp/api/v3/repositories/ansible/ansible/01a25cb3-c5ca-71eb-8a81-87c9d7aebf0b/\",\"description\":\"repository created via ansible\",\"pulp_labels\":{},\"pulp_created\":\"2026-12-09T21:26:55.178574Z\",\"versions_href\":\"/pulp/api/v3/repositories/ansible/ansible/01a25cb3-c5ca-71eb-8a81-87c9d7aebf0b/versions/\",\"last_sync_task\":null,\"pulp_last_updated\":\"2026-12-09T21:26:56.517705Z\",\"retain_checkpoints\":null,\"latest_version_href\":\"/pulp/api/v3/repositories/ansible/ansible/01a25cb3-c5ca-71eb-8a81-87c9d7aebf0b/versions/0/\",\"retain_repo_versions\":null,\"last_synced_metadata_time\":null},\"pulp_api_version\":\"v3\"}"
+                }
+            }
+        }
+    ]
+}

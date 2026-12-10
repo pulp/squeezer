@@ -27,48 +27,48 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Date": [
-                        "Wed, 24 Jun 2026 15:07:26 GMT"
-                    ],
                     "Vary": [
                         "Accept"
                     ],
-                    "Referrer-Policy": [
-                        "same-origin"
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:51:11 GMT"
                     ],
                     "Server": [
-                        "nginx/1.22.1"
-                    ],
-                    "Connection": [
-                        "keep-alive"
-                    ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "X-Content-Type-Options": [
-                        "nosniff"
-                    ],
-                    "X-Frame-Options": [
-                        "DENY"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
-                    ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
+                        "nginx/1.26.3"
                     ],
                     "Content-Length": [
                         "869"
                     ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
                     "Correlation-ID": [
-                        "72be33b8aeaf4963a775db1a9519c957"
+                        "5188c0e51a6e4e10be632fa853822f4f"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Content-Type": [
+                        "application/json"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/distributions/file/file/019efa2b-f3bb-7840-ae71-38487bf701b2/\",\"prn\":\"prn:file.filedistribution:019efa2b-f3bb-7840-ae71-38487bf701b2\",\"pulp_created\":\"2026-06-24T15:07:24.987679Z\",\"pulp_last_updated\":\"2026-06-24T15:07:24.987689Z\",\"base_path\":\"test_file_base_path\",\"base_url\":\"http://localhost:8080/pulp/content/test_file_base_path/\",\"content_guard\":\"/pulp/api/v3/contentguards/certguard/x509/019efa2b-e90d-7710-a4b2-ca8e07dfadac/\",\"content_guard_prn\":\"prn:certguard.x509certguard:019efa2b-e90d-7710-a4b2-ca8e07dfadac\",\"no_content_change_since\":\"2026-06-24T15:07:24.987689Z\",\"hidden\":false,\"pulp_labels\":{},\"name\":\"test_file_distribution\",\"repository\":null,\"repository_version\":null,\"publication\":\"/pulp/api/v3/publications/file/file/019efa2b-e0fc-74cd-87d0-8d7817efd382/\",\"checkpoint\":false}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/distributions/file/file/01a25cc9-f711-76a0-bda2-4d8751b7b451/\",\"prn\":\"prn:file.filedistribution:01a25cc9-f711-76a0-bda2-4d8751b7b451\",\"pulp_created\":\"2026-12-09T21:51:09.586209Z\",\"pulp_last_updated\":\"2026-12-09T21:51:09.586217Z\",\"base_path\":\"test_file_base_path\",\"base_url\":\"http://localhost:8080/pulp/content/test_file_base_path/\",\"content_guard\":\"/pulp/api/v3/contentguards/certguard/x509/01a25cc9-ecca-756c-ab03-cc2c3ca5d2d9/\",\"content_guard_prn\":\"prn:certguard.x509certguard:01a25cc9-ecca-756c-ab03-cc2c3ca5d2d9\",\"no_content_change_since\":\"2026-12-09T21:51:09.586217Z\",\"hidden\":false,\"pulp_labels\":{},\"name\":\"test_file_distribution\",\"repository\":null,\"repository_version\":null,\"publication\":\"/pulp/api/v3/publications/file/file/01a25cc9-e515-7428-bffc-cefc8897211f/\",\"checkpoint\":false}]}"
                 }
             }
         }

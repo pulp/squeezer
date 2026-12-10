@@ -27,48 +27,48 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Date": [
-                        "Wed, 24 Jun 2026 15:09:17 GMT"
+                    "Referrer-Policy": [
+                        "same-origin"
                     ],
                     "Content-Type": [
                         "application/json"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
                     ],
                     "Vary": [
                         "Accept"
                     ],
                     "Correlation-ID": [
-                        "b83e626d0b964a95a2a8055c57d98ed8"
-                    ],
-                    "Server": [
-                        "nginx/1.22.1"
-                    ],
-                    "Connection": [
-                        "keep-alive"
-                    ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
-                    ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
-                    ],
-                    "Content-Length": [
-                        "761"
-                    ],
-                    "Referrer-Policy": [
-                        "same-origin"
+                        "3ae19a6aa6594e7da25c545e77006497"
                     ],
                     "X-Content-Type-Options": [
                         "nosniff"
                     ],
-                    "X-Frame-Options": [
-                        "DENY"
+                    "Content-Length": [
+                        "916"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:30:06 GMT"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/deb/apt/019efa2d-a818-7502-91d2-8963e11be14b/\",\"prn\":\"prn:deb.aptrepository:019efa2d-a818-7502-91d2-8963e11be14b\",\"pulp_created\":\"2026-06-24T15:09:16.697304Z\",\"pulp_last_updated\":\"2026-06-24T15:09:16.704198Z\",\"versions_href\":\"/pulp/api/v3/repositories/deb/apt/019efa2d-a818-7502-91d2-8963e11be14b/versions/\",\"pulp_labels\":{},\"latest_version_href\":\"/pulp/api/v3/repositories/deb/apt/019efa2d-a818-7502-91d2-8963e11be14b/versions/0/\",\"name\":\"test_deb_repository\",\"description\":null,\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":false,\"publish_upstream_release_fields\":true,\"signing_service\":null,\"signing_service_release_overrides\":{}}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/deb/apt/01a25cb6-afd9-7691-a88a-7692b04f4737/\",\"prn\":\"prn:deb.aptrepository:01a25cb6-afd9-7691-a88a-7692b04f4737\",\"pulp_created\":\"2026-12-09T21:30:06.169888Z\",\"pulp_last_updated\":\"2026-12-09T21:30:06.172167Z\",\"versions_href\":\"/pulp/api/v3/repositories/deb/apt/01a25cb6-afd9-7691-a88a-7692b04f4737/versions/\",\"pulp_labels\":{},\"latest_version_href\":\"/pulp/api/v3/repositories/deb/apt/01a25cb6-afd9-7691-a88a-7692b04f4737/versions/0/\",\"name\":\"test_deb_repository\",\"description\":null,\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":false,\"publish_upstream_release_fields\":true,\"signing_service\":null,\"signing_service_release_overrides\":{},\"package_signing_fingerprint_release_overrides\":{},\"package_signing_service\":null,\"package_signing_fingerprint\":null,\"excluded_package_metadata_fields\":[]}]}"
                 }
             }
         }

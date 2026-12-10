@@ -27,48 +27,48 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "X-Content-Type-Options": [
-                        "nosniff"
+                    "Content-Type": [
+                        "application/json"
                     ],
-                    "Content-Length": [
-                        "777"
-                    ],
-                    "Server": [
-                        "nginx/1.22.1"
-                    ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:30:16 GMT"
                     ],
                     "Vary": [
                         "Accept"
                     ],
-                    "Correlation-ID": [
-                        "3397615e76ad46feb1b0d78a52d79675"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
-                    ],
-                    "Date": [
-                        "Wed, 24 Jun 2026 15:09:28 GMT"
-                    ],
-                    "X-Frame-Options": [
-                        "DENY"
+                    "X-Content-Type-Options": [
+                        "nosniff"
                     ],
                     "Referrer-Policy": [
                         "same-origin"
                     ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Correlation-ID": [
+                        "50de652beff2462aa014ae4bb905cb33"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
                     "Connection": [
                         "keep-alive"
                     ],
-                    "Content-Type": [
-                        "application/json"
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Content-Length": [
+                        "932"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/deb/apt/019efa2d-a818-7502-91d2-8963e11be14b/\",\"prn\":\"prn:deb.aptrepository:019efa2d-a818-7502-91d2-8963e11be14b\",\"pulp_created\":\"2026-06-24T15:09:16.697304Z\",\"pulp_last_updated\":\"2026-06-24T15:09:28.031549Z\",\"versions_href\":\"/pulp/api/v3/repositories/deb/apt/019efa2d-a818-7502-91d2-8963e11be14b/versions/\",\"pulp_labels\":{\"test_label\":\"1\"},\"latest_version_href\":\"/pulp/api/v3/repositories/deb/apt/019efa2d-a818-7502-91d2-8963e11be14b/versions/0/\",\"name\":\"test_deb_repository\",\"description\":null,\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":false,\"publish_upstream_release_fields\":true,\"signing_service\":null,\"signing_service_release_overrides\":{}}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/deb/apt/01a25cb6-afd9-7691-a88a-7692b04f4737/\",\"prn\":\"prn:deb.aptrepository:01a25cb6-afd9-7691-a88a-7692b04f4737\",\"pulp_created\":\"2026-12-09T21:30:06.169888Z\",\"pulp_last_updated\":\"2026-12-09T21:30:15.270016Z\",\"versions_href\":\"/pulp/api/v3/repositories/deb/apt/01a25cb6-afd9-7691-a88a-7692b04f4737/versions/\",\"pulp_labels\":{\"test_label\":\"1\"},\"latest_version_href\":\"/pulp/api/v3/repositories/deb/apt/01a25cb6-afd9-7691-a88a-7692b04f4737/versions/0/\",\"name\":\"test_deb_repository\",\"description\":null,\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":false,\"publish_upstream_release_fields\":true,\"signing_service\":null,\"signing_service_release_overrides\":{},\"package_signing_fingerprint_release_overrides\":{},\"package_signing_service\":null,\"package_signing_fingerprint\":null,\"excluded_package_metadata_fields\":[]}]}"
                 }
             }
         }

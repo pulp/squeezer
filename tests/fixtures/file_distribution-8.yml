@@ -27,44 +27,44 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Connection": [
-                        "keep-alive"
-                    ],
-                    "Content-Type": [
-                        "application/json"
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
                     ],
                     "X-Content-Type-Options": [
                         "nosniff"
                     ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
+                    "Referrer-Policy": [
+                        "same-origin"
                     ],
                     "Content-Length": [
                         "52"
                     ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Type": [
+                        "application/json"
                     ],
                     "Date": [
-                        "Wed, 24 Jun 2026 15:07:30 GMT"
+                        "Wed, 09 Dec 2026 21:51:15 GMT"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
                     ],
                     "Correlation-ID": [
-                        "b2d9141cd3d14aada70e7fa255fba168"
+                        "66a3ea9317c34629b0d461c40c3721c7"
                     ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "Server": [
-                        "nginx/1.22.1"
-                    ],
-                    "Referrer-Policy": [
-                        "same-origin"
+                    "Vary": [
+                        "Accept"
                     ],
                     "X-Frame-Options": [
                         "DENY"
                     ],
-                    "Vary": [
-                        "Accept"
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
                     ]
                 },
                 "body": {

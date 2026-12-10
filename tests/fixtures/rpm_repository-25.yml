@@ -27,11 +27,32 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Date": [
-                        "Wed, 24 Jun 2026 15:10:03 GMT"
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
                     ],
-                    "Connection": [
-                        "keep-alive"
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Content-Length": [
+                        "52"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:34:53 GMT"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Correlation-ID": [
+                        "3892aa30b9ec4263b13e73ed54b8b96e"
                     ],
                     "Referrer-Policy": [
                         "same-origin"
@@ -39,32 +60,11 @@
                     "X-Frame-Options": [
                         "DENY"
                     ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
                     "Content-Type": [
                         "application/json"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
-                    ],
-                    "Correlation-ID": [
-                        "5647639db5ff43f987d60dfa7ec9fd0c"
-                    ],
-                    "Server": [
-                        "nginx/1.22.1"
-                    ],
-                    "X-Content-Type-Options": [
-                        "nosniff"
-                    ],
-                    "Content-Length": [
-                        "52"
-                    ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
-                    ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "Vary": [
-                        "Accept"
                     ]
                 },
                 "body": {

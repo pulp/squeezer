@@ -1,438 +1,378 @@
-interactions:
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      User-Agent:
-      - Squeezer/0.1.0-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/repositories/rpm/rpm/?name=test_rpm_repository&offset=0&limit=1
-  response:
-    body:
-      string: '{"count":1,"next":null,"previous":null,"results":[{"pulp_href":"/pulp/api/v3/repositories/rpm/rpm/0194a25f-a46e-7ce8-bdbc-c2f68d0ec741/","prn":"prn:rpm.rpmrepository:0194a25f-a46e-7ce8-bdbc-c2f68d0ec741","pulp_created":"2025-01-26T11:29:24.591515Z","pulp_last_updated":"2025-01-26T11:29:40.320786Z","versions_href":"/pulp/api/v3/repositories/rpm/rpm/0194a25f-a46e-7ce8-bdbc-c2f68d0ec741/versions/","pulp_labels":{},"latest_version_href":"/pulp/api/v3/repositories/rpm/rpm/0194a25f-a46e-7ce8-bdbc-c2f68d0ec741/versions/1/","name":"test_rpm_repository","description":null,"retain_repo_versions":null,"remote":null,"autopublish":false,"metadata_signing_service":null,"package_signing_service":null,"package_signing_fingerprint":"","retain_package_versions":0,"checksum_type":null,"metadata_checksum_type":null,"package_checksum_type":null,"gpgcheck":null,"repo_gpgcheck":null,"sqlite_metadata":false,"repo_config":{},"compression_type":null}]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, POST, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '940'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - f64a8cdfa4a0452680322319ad250686
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Sun, 26 Jan 2025 11:29:41 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Correlation-Id:
-      - f64a8cdfa4a0452680322319ad250686
-      User-Agent:
-      - Squeezer/0.1.0-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/remotes/rpm/rpm/?name=test_rpm_remote&offset=0&limit=1
-  response:
-    body:
-      string: '{"count":1,"next":null,"previous":null,"results":[{"pulp_href":"/pulp/api/v3/remotes/rpm/rpm/0194a25f-a6b3-72b6-b207-87c503046523/","prn":"prn:rpm.rpmremote:0194a25f-a6b3-72b6-b207-87c503046523","pulp_created":"2025-01-26T11:29:25.172066Z","pulp_last_updated":"2025-01-26T11:29:25.172080Z","name":"test_rpm_remote","url":"https://fixtures.pulpproject.org/rpm-unsigned/","ca_cert":null,"client_cert":null,"tls_validation":true,"proxy_url":null,"pulp_labels":{},"download_concurrency":null,"max_retries":null,"policy":"immediate","total_timeout":null,"connect_timeout":null,"sock_connect_timeout":null,"sock_read_timeout":null,"headers":null,"rate_limit":null,"hidden_fields":[{"name":"client_key","is_set":false},{"name":"proxy_username","is_set":false},{"name":"proxy_password","is_set":false},{"name":"username","is_set":false},{"name":"password","is_set":false}],"sles_auth_token":null}]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, POST, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '890'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - f64a8cdfa4a0452680322319ad250686
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Sun, 26 Jan 2025 11:29:42 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: '{"remote": "/pulp/api/v3/remotes/rpm/rpm/0194a25f-a6b3-72b6-b207-87c503046523/",
-      "sync_policy": "additive", "skip_types": ["srpm", "treeinfo"], "optimize": true}'
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '161'
-      Correlation-Id:
-      - f64a8cdfa4a0452680322319ad250686
-      User-Agent:
-      - Squeezer/0.1.0-dev
-      content-type:
-      - application/json
-    method: POST
-    uri: http://pulp.example.org/pulp/api/v3/repositories/rpm/rpm/0194a25f-a46e-7ce8-bdbc-c2f68d0ec741/sync/
-  response:
-    body:
-      string: '{"task":"/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/"}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - POST, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '67'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - f64a8cdfa4a0452680322319ad250686
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Sun, 26 Jan 2025 11:29:42 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 202
-      message: Accepted
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Correlation-Id:
-      - f64a8cdfa4a0452680322319ad250686
-      User-Agent:
-      - Squeezer/0.1.0-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/","prn":"prn:core.task:0194a25f-e9bb-7779-987a-3d8a354c2ef9","pulp_created":"2025-01-26T11:29:42.331841Z","pulp_last_updated":"2025-01-26T11:29:42.331855Z","state":"running","name":"pulp_rpm.app.tasks.synchronizing.synchronize","logging_cid":"f64a8cdfa4a0452680322319ad250686","created_by":"/pulp/api/v3/users/1/","unblocked_at":"2025-01-26T11:29:42.346398Z","started_at":"2025-01-26T11:29:42.385775Z","finished_at":null,"error":null,"worker":"/pulp/api/v3/workers/0194a25c-5862-7d11-9b2e-d389e96e7069/","parent_task":null,"child_tasks":[],"task_group":null,"progress_reports":[],"created_resources":[],"reserved_resources_record":["prn:rpm.rpmrepository:0194a25f-a46e-7ce8-bdbc-c2f68d0ec741","shared:prn:rpm.rpmremote:0194a25f-a6b3-72b6-b207-87c503046523","shared:prn:core.domain:0194a25b-8114-7dfe-8f64-04c6d8e26465"]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '890'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - f64a8cdfa4a0452680322319ad250686
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Sun, 26 Jan 2025 11:29:42 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Correlation-Id:
-      - f64a8cdfa4a0452680322319ad250686
-      User-Agent:
-      - Squeezer/0.1.0-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/","prn":"prn:core.task:0194a25f-e9bb-7779-987a-3d8a354c2ef9","pulp_created":"2025-01-26T11:29:42.331841Z","pulp_last_updated":"2025-01-26T11:29:42.331855Z","state":"running","name":"pulp_rpm.app.tasks.synchronizing.synchronize","logging_cid":"f64a8cdfa4a0452680322319ad250686","created_by":"/pulp/api/v3/users/1/","unblocked_at":"2025-01-26T11:29:42.346398Z","started_at":"2025-01-26T11:29:42.385775Z","finished_at":null,"error":null,"worker":"/pulp/api/v3/workers/0194a25c-5862-7d11-9b2e-d389e96e7069/","parent_task":null,"child_tasks":[],"task_group":null,"progress_reports":[],"created_resources":[],"reserved_resources_record":["prn:rpm.rpmrepository:0194a25f-a46e-7ce8-bdbc-c2f68d0ec741","shared:prn:rpm.rpmremote:0194a25f-a6b3-72b6-b207-87c503046523","shared:prn:core.domain:0194a25b-8114-7dfe-8f64-04c6d8e26465"]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '890'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - f64a8cdfa4a0452680322319ad250686
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Sun, 26 Jan 2025 11:29:43 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Correlation-Id:
-      - f64a8cdfa4a0452680322319ad250686
-      User-Agent:
-      - Squeezer/0.1.0-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/","prn":"prn:core.task:0194a25f-e9bb-7779-987a-3d8a354c2ef9","pulp_created":"2025-01-26T11:29:42.331841Z","pulp_last_updated":"2025-01-26T11:29:42.331855Z","state":"running","name":"pulp_rpm.app.tasks.synchronizing.synchronize","logging_cid":"f64a8cdfa4a0452680322319ad250686","created_by":"/pulp/api/v3/users/1/","unblocked_at":"2025-01-26T11:29:42.346398Z","started_at":"2025-01-26T11:29:42.385775Z","finished_at":null,"error":null,"worker":"/pulp/api/v3/workers/0194a25c-5862-7d11-9b2e-d389e96e7069/","parent_task":null,"child_tasks":[],"task_group":null,"progress_reports":[],"created_resources":[],"reserved_resources_record":["prn:rpm.rpmrepository:0194a25f-a46e-7ce8-bdbc-c2f68d0ec741","shared:prn:rpm.rpmremote:0194a25f-a6b3-72b6-b207-87c503046523","shared:prn:core.domain:0194a25b-8114-7dfe-8f64-04c6d8e26465"]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '890'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - f64a8cdfa4a0452680322319ad250686
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Sun, 26 Jan 2025 11:29:45 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Correlation-Id:
-      - f64a8cdfa4a0452680322319ad250686
-      User-Agent:
-      - Squeezer/0.1.0-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/","prn":"prn:core.task:0194a25f-e9bb-7779-987a-3d8a354c2ef9","pulp_created":"2025-01-26T11:29:42.331841Z","pulp_last_updated":"2025-01-26T11:29:42.331855Z","state":"running","name":"pulp_rpm.app.tasks.synchronizing.synchronize","logging_cid":"f64a8cdfa4a0452680322319ad250686","created_by":"/pulp/api/v3/users/1/","unblocked_at":"2025-01-26T11:29:42.346398Z","started_at":"2025-01-26T11:29:42.385775Z","finished_at":null,"error":null,"worker":"/pulp/api/v3/workers/0194a25c-5862-7d11-9b2e-d389e96e7069/","parent_task":null,"child_tasks":[],"task_group":null,"progress_reports":[],"created_resources":[],"reserved_resources_record":["prn:rpm.rpmrepository:0194a25f-a46e-7ce8-bdbc-c2f68d0ec741","shared:prn:rpm.rpmremote:0194a25f-a6b3-72b6-b207-87c503046523","shared:prn:core.domain:0194a25b-8114-7dfe-8f64-04c6d8e26465"]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '890'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - f64a8cdfa4a0452680322319ad250686
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Sun, 26 Jan 2025 11:29:46 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Correlation-Id:
-      - f64a8cdfa4a0452680322319ad250686
-      User-Agent:
-      - Squeezer/0.1.0-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/","prn":"prn:core.task:0194a25f-e9bb-7779-987a-3d8a354c2ef9","pulp_created":"2025-01-26T11:29:42.331841Z","pulp_last_updated":"2025-01-26T11:29:42.331855Z","state":"running","name":"pulp_rpm.app.tasks.synchronizing.synchronize","logging_cid":"f64a8cdfa4a0452680322319ad250686","created_by":"/pulp/api/v3/users/1/","unblocked_at":"2025-01-26T11:29:42.346398Z","started_at":"2025-01-26T11:29:42.385775Z","finished_at":null,"error":null,"worker":"/pulp/api/v3/workers/0194a25c-5862-7d11-9b2e-d389e96e7069/","parent_task":null,"child_tasks":[],"task_group":null,"progress_reports":[],"created_resources":[],"reserved_resources_record":["prn:rpm.rpmrepository:0194a25f-a46e-7ce8-bdbc-c2f68d0ec741","shared:prn:rpm.rpmremote:0194a25f-a6b3-72b6-b207-87c503046523","shared:prn:core.domain:0194a25b-8114-7dfe-8f64-04c6d8e26465"]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '890'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - f64a8cdfa4a0452680322319ad250686
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Sun, 26 Jan 2025 11:29:47 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Correlation-Id:
-      - f64a8cdfa4a0452680322319ad250686
-      User-Agent:
-      - Squeezer/0.1.0-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/tasks/0194a25f-e9bb-7779-987a-3d8a354c2ef9/","prn":"prn:core.task:0194a25f-e9bb-7779-987a-3d8a354c2ef9","pulp_created":"2025-01-26T11:29:42.331841Z","pulp_last_updated":"2025-01-26T11:29:42.331855Z","state":"completed","name":"pulp_rpm.app.tasks.synchronizing.synchronize","logging_cid":"f64a8cdfa4a0452680322319ad250686","created_by":"/pulp/api/v3/users/1/","unblocked_at":"2025-01-26T11:29:42.346398Z","started_at":"2025-01-26T11:29:42.385775Z","finished_at":"2025-01-26T11:29:48.593700Z","error":null,"worker":"/pulp/api/v3/workers/0194a25c-5862-7d11-9b2e-d389e96e7069/","parent_task":null,"child_tasks":[],"task_group":null,"progress_reports":[{"message":"Skipping
-        Sync (no change from previous sync)","code":"sync.was_skipped","state":"completed","total":1,"done":1,"suffix":null}],"created_resources":[],"reserved_resources_record":["prn:rpm.rpmrepository:0194a25f-a46e-7ce8-bdbc-c2f68d0ec741","shared:prn:rpm.rpmremote:0194a25f-a6b3-72b6-b207-87c503046523","shared:prn:core.domain:0194a25b-8114-7dfe-8f64-04c6d8e26465"]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '1054'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - f64a8cdfa4a0452680322319ad250686
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Sun, 26 Jan 2025 11:29:48 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-version: 1
+{
+    "version": 1,
+    "interactions": [
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/repositories/rpm/rpm/?name=test_rpm_repository&offset=0&limit=1",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Content-Length": [
+                        "963"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-ID": [
+                        "a7803180ac244517b1921a826e745bc7"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:35:01 GMT"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ]
+                },
+                "body": {
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/rpm/rpm/01a25cbb-1f5e-7067-bc92-0339286efbf4/\",\"prn\":\"prn:rpm.rpmrepository:01a25cbb-1f5e-7067-bc92-0339286efbf4\",\"pulp_created\":\"2026-12-09T21:34:56.862310Z\",\"pulp_last_updated\":\"2026-12-09T21:34:59.897632Z\",\"versions_href\":\"/pulp/api/v3/repositories/rpm/rpm/01a25cbb-1f5e-7067-bc92-0339286efbf4/versions/\",\"pulp_labels\":{},\"latest_version_href\":\"/pulp/api/v3/repositories/rpm/rpm/01a25cbb-1f5e-7067-bc92-0339286efbf4/versions/1/\",\"name\":\"test_rpm_repository\",\"description\":null,\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":false,\"metadata_signing_service\":null,\"package_signing_service\":null,\"package_signing_fingerprint\":null,\"retain_package_versions\":0,\"checksum_type\":null,\"metadata_checksum_type\":null,\"package_checksum_type\":null,\"sqlite_metadata\":false,\"repo_config\":{},\"compression_type\":null,\"layout\":null,\"osv_config\":null}]}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/remotes/rpm/rpm/?name=test_rpm_remote&offset=0&limit=1",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "a7803180ac244517b1921a826e745bc7"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Content-Length": [
+                        "890"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-ID": [
+                        "a7803180ac244517b1921a826e745bc7"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:35:01 GMT"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ]
+                },
+                "body": {
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/remotes/rpm/rpm/01a25cbb-222a-7048-966e-1362095f2bd1/\",\"prn\":\"prn:rpm.rpmremote:01a25cbb-222a-7048-966e-1362095f2bd1\",\"pulp_created\":\"2026-12-09T21:34:57.578426Z\",\"pulp_last_updated\":\"2026-12-09T21:34:57.578435Z\",\"name\":\"test_rpm_remote\",\"url\":\"https://fixtures.pulpproject.org/rpm-unsigned/\",\"pulp_labels\":{},\"policy\":\"immediate\",\"hidden_fields\":[{\"name\":\"client_key\",\"is_set\":false},{\"name\":\"proxy_username\",\"is_set\":false},{\"name\":\"proxy_password\",\"is_set\":false},{\"name\":\"username\",\"is_set\":false},{\"name\":\"password\",\"is_set\":false}],\"ca_cert\":null,\"client_cert\":null,\"tls_validation\":true,\"proxy_url\":null,\"max_retries\":null,\"total_timeout\":null,\"connect_timeout\":null,\"sock_connect_timeout\":null,\"sock_read_timeout\":null,\"headers\":null,\"download_concurrency\":null,\"rate_limit\":null,\"sles_auth_token\":null}]}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "POST",
+                "uri": "http://pulp.example.org/pulp/api/v3/repositories/rpm/rpm/01a25cbb-1f5e-7067-bc92-0339286efbf4/sync/",
+                "body": "{\"remote\": \"/pulp/api/v3/remotes/rpm/rpm/01a25cbb-222a-7048-966e-1362095f2bd1/\", \"sync_policy\": \"additive\", \"skip_types\": [\"srpm\", \"treeinfo\"], \"optimize\": true}",
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "a7803180ac244517b1921a826e745bc7"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Content-Length": [
+                        "161"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 202,
+                    "message": "Accepted"
+                },
+                "headers": {
+                    "Allow": [
+                        "POST, OPTIONS"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Content-Length": [
+                        "67"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-ID": [
+                        "a7803180ac244517b1921a826e745bc7"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:35:01 GMT"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ]
+                },
+                "body": {
+                    "string": "{\"task\":\"/pulp/api/v3/tasks/01a25cbb-333b-7724-9eed-afe4ed093b03/\"}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/tasks/01a25cbb-333b-7724-9eed-afe4ed093b03/",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "a7803180ac244517b1921a826e745bc7"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Allow": [
+                        "GET, PATCH, DELETE, HEAD, OPTIONS"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Content-Length": [
+                        "899"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-ID": [
+                        "a7803180ac244517b1921a826e745bc7"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:35:02 GMT"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ]
+                },
+                "body": {
+                    "string": "{\"pulp_href\":\"/pulp/api/v3/tasks/01a25cbb-333b-7724-9eed-afe4ed093b03/\",\"prn\":\"prn:core.task:01a25cbb-333b-7724-9eed-afe4ed093b03\",\"pulp_created\":\"2026-12-09T21:35:01.948245Z\",\"pulp_last_updated\":\"2026-12-09T21:35:01.947298Z\",\"state\":\"running\",\"name\":\"pulp_rpm.app.tasks.synchronizing.synchronize\",\"logging_cid\":\"a7803180ac244517b1921a826e745bc7\",\"created_by\":\"/pulp/api/v3/users/1/\",\"unblocked_at\":\"2026-12-09T21:35:01.956499Z\",\"started_at\":\"2026-12-09T21:35:01.975686Z\",\"finished_at\":null,\"error\":null,\"worker\":null,\"parent_task\":null,\"child_tasks\":[],\"task_group\":null,\"progress_reports\":[],\"created_resources\":[],\"created_resource_prns\":[],\"reserved_resources_record\":[\"prn:rpm.rpmrepository:01a25cbb-1f5e-7067-bc92-0339286efbf4\",\"shared:prn:rpm.rpmremote:01a25cbb-222a-7048-966e-1362095f2bd1\",\"shared:prn:core.domain:6c4fcc42-d1db-4913-b6d0-0f1cc1904ab7\"],\"result\":null,\"pulp_api_version\":\"v3\"}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/tasks/01a25cbb-333b-7724-9eed-afe4ed093b03/",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "a7803180ac244517b1921a826e745bc7"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Allow": [
+                        "GET, PATCH, DELETE, HEAD, OPTIONS"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Content-Length": [
+                        "1063"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-ID": [
+                        "a7803180ac244517b1921a826e745bc7"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:35:03 GMT"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ]
+                },
+                "body": {
+                    "string": "{\"pulp_href\":\"/pulp/api/v3/tasks/01a25cbb-333b-7724-9eed-afe4ed093b03/\",\"prn\":\"prn:core.task:01a25cbb-333b-7724-9eed-afe4ed093b03\",\"pulp_created\":\"2026-12-09T21:35:01.948245Z\",\"pulp_last_updated\":\"2026-12-09T21:35:01.947298Z\",\"state\":\"completed\",\"name\":\"pulp_rpm.app.tasks.synchronizing.synchronize\",\"logging_cid\":\"a7803180ac244517b1921a826e745bc7\",\"created_by\":\"/pulp/api/v3/users/1/\",\"unblocked_at\":\"2026-12-09T21:35:01.956499Z\",\"started_at\":\"2026-12-09T21:35:01.975686Z\",\"finished_at\":\"2026-12-09T21:35:02.296275Z\",\"error\":null,\"worker\":null,\"parent_task\":null,\"child_tasks\":[],\"task_group\":null,\"progress_reports\":[{\"message\":\"Skipping Sync (no change from previous sync)\",\"code\":\"sync.was_skipped\",\"state\":\"completed\",\"total\":1,\"done\":1,\"suffix\":null}],\"created_resources\":[],\"created_resource_prns\":[],\"reserved_resources_record\":[\"prn:rpm.rpmrepository:01a25cbb-1f5e-7067-bc92-0339286efbf4\",\"shared:prn:rpm.rpmremote:01a25cbb-222a-7048-966e-1362095f2bd1\",\"shared:prn:core.domain:6c4fcc42-d1db-4913-b6d0-0f1cc1904ab7\"],\"result\":null,\"pulp_api_version\":\"v3\"}"
+                }
+            }
+        }
+    ]
+}

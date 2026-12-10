@@ -26,6 +26,12 @@ and install the resulting `tar.gz` file with
 
     $ ansible-galaxy collection install pulp-squeezer-<version>.tar.gz
 
+### Requirements
+
+The modules run on the host that talks to Pulp and need [pulp-glue](https://pypi.org/project/pulp-glue/) there,
+plus [pulp-glue-deb](https://pypi.org/project/pulp-glue-deb/) for the deb modules.
+pulp-glue 0.41 and later need pulpcore 3.49 or later; for an older server, install `pulp-glue<0.41`.
+
 ## Documentation
 
 You can find the inline documentation of each module with `ansible-doc pulp.squeezer.<module_name>`.

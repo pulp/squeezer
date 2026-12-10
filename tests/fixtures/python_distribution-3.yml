@@ -11,7 +11,7 @@
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -28,16 +28,7 @@
                 },
                 "headers": {
                     "Date": [
-                        "Sat, 05 Sep 2026 08:26:11 GMT"
-                    ],
-                    "Content-Length": [
-                        "890"
-                    ],
-                    "X-Content-Type-Options": [
-                        "nosniff"
-                    ],
-                    "Correlation-ID": [
-                        "23e53c4d8cd94ff6bdff9cdfd8399c0c"
+                        "Wed, 09 Dec 2026 21:32:27 GMT"
                     ],
                     "Cross-Origin-Opener-Policy": [
                         "same-origin"
@@ -45,30 +36,39 @@
                     "Content-Type": [
                         "application/json"
                     ],
-                    "Referrer-Policy": [
-                        "same-origin"
-                    ],
-                    "Vary": [
-                        "Accept"
+                    "Server": [
+                        "nginx/1.26.3"
                     ],
                     "Access-Control-Expose-Headers": [
                         "Correlation-ID"
                     ],
-                    "X-Frame-Options": [
-                        "DENY"
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Correlation-ID": [
+                        "2a8571c68d7d4eeca391066dd3ed08c0"
+                    ],
+                    "Content-Length": [
+                        "890"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
                     ],
                     "Allow": [
                         "GET, POST, HEAD, OPTIONS"
                     ],
-                    "Server": [
-                        "nginx/1.26.3"
-                    ],
-                    "Connection": [
-                        "keep-alive"
+                    "X-Frame-Options": [
+                        "DENY"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/distributions/python/pypi/01a070ac-d04c-7484-b234-618e2e6fda25/\",\"prn\":\"prn:python.pythondistribution:01a070ac-d04c-7484-b234-618e2e6fda25\",\"pulp_created\":\"2026-09-05T08:26:08.845444Z\",\"pulp_last_updated\":\"2026-09-05T08:26:08.845451Z\",\"base_path\":\"test_python_base_path\",\"base_url\":\"https://b118d6859fe9/pypi/test_python_base_path/\",\"content_guard\":\"/pulp/api/v3/contentguards/certguard/x509/01a070a0-a5da-729b-81bf-27a5e8e13b6b/\",\"content_guard_prn\":\"prn:certguard.x509certguard:01a070a0-a5da-729b-81bf-27a5e8e13b6b\",\"no_content_change_since\":\"2026-09-05T08:26:08.845451Z\",\"hidden\":false,\"pulp_labels\":{},\"name\":\"test_python_distribution\",\"repository\":null,\"repository_version\":null,\"publication\":\"/pulp/api/v3/publications/python/pypi/01a070ac-bdb3-7ac4-99f6-bf10eb29b7ad/\",\"allow_uploads\":true,\"remote\":null}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/distributions/python/pypi/01a25cb8-cce8-776f-9ef3-88d42da6d4a0/\",\"prn\":\"prn:python.pythondistribution:01a25cb8-cce8-776f-9ef3-88d42da6d4a0\",\"pulp_created\":\"2026-12-09T21:32:24.680527Z\",\"pulp_last_updated\":\"2026-12-09T21:32:24.680533Z\",\"base_path\":\"test_python_base_path\",\"base_url\":\"https://ec69e0b4c83b/pypi/test_python_base_path/\",\"content_guard\":\"/pulp/api/v3/contentguards/certguard/x509/01a25cb8-c50f-77e9-8579-002e6b226cd2/\",\"content_guard_prn\":\"prn:certguard.x509certguard:01a25cb8-c50f-77e9-8579-002e6b226cd2\",\"no_content_change_since\":\"2026-12-09T21:32:24.680533Z\",\"hidden\":false,\"pulp_labels\":{},\"name\":\"test_python_distribution\",\"repository\":null,\"repository_version\":null,\"publication\":\"/pulp/api/v3/publications/python/pypi/01a25cb8-bd58-7016-9d32-53755a13d012/\",\"allow_uploads\":true,\"remote\":null}]}"
                 }
             }
         }

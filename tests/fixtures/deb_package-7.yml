@@ -11,7 +11,7 @@
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -27,14 +27,20 @@
                     "message": "OK"
                 },
                 "headers": {
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Content-Length": [
+                        "1639"
+                    ],
                     "Cross-Origin-Opener-Policy": [
                         "same-origin"
                     ],
-                    "X-Content-Type-Options": [
-                        "nosniff"
+                    "X-Frame-Options": [
+                        "DENY"
                     ],
-                    "Content-Length": [
-                        "1534"
+                    "Correlation-ID": [
+                        "aa1e2566288542e0980428af8b69f267"
                     ],
                     "Referrer-Policy": [
                         "same-origin"
@@ -42,33 +48,27 @@
                     "Allow": [
                         "GET, POST, HEAD, OPTIONS"
                     ],
-                    "Correlation-ID": [
-                        "00e753d13f9748baa8697e9b1f5b6e95"
-                    ],
-                    "Server": [
-                        "nginx/1.22.1"
-                    ],
-                    "X-Frame-Options": [
-                        "DENY"
-                    ],
-                    "Date": [
-                        "Mon, 24 Aug 2026 09:43:52 GMT"
-                    ],
                     "Access-Control-Expose-Headers": [
                         "Correlation-ID"
                     ],
-                    "Vary": [
-                        "Accept"
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:29:31 GMT"
                     ],
                     "Content-Type": [
                         "application/json"
                     ],
-                    "Connection": [
-                        "keep-alive"
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/content/deb/packages/01a03327-87ef-78a5-a0ca-c2178d452f3c/\",\"prn\":\"prn:deb.package:01a03327-87ef-78a5-a0ca-c2178d452f3c\",\"pulp_created\":\"2026-08-24T09:43:43.855716Z\",\"pulp_last_updated\":\"2026-08-24T09:43:43.855730Z\",\"pulp_labels\":{},\"vuln_report\":null,\"artifact\":\"/pulp/api/v3/artifacts/01a03327-8754-772b-9c59-8f0c9f7afc71/\",\"relative_path\":\"pool/g/geirrodr/geirrodr_1.0_armeb.deb\",\"md5\":null,\"sha1\":null,\"sha224\":\"4e7f5641b0c912087fdc42a99aa3226c984f38dc169f8387e4d36622\",\"sha256\":\"eb061a19af924d0add800ea5c86546d125f96454b45e60a541c205bdba5f6f6b\",\"sha384\":\"e44ba9043b39e09f7c086178e0fd51ef6bc61bcd40f6fb80d308b2e6cf025d34167f73906289dc771059813acae432af\",\"sha512\":\"6adf58df1e40469bac2a7ee2cb170c0aba7eab4ec3596250258b2bb15ab184165d85450d486d0f7ada1552c2bef5b06377049b8894417e8bd92c08f7f8785afc\",\"package\":\"geirrodr\",\"source\":null,\"version\":\"1.0\",\"architecture\":\"armeb\",\"section\":\"misc\",\"priority\":\"optional\",\"origin\":null,\"tag\":null,\"bugs\":null,\"essential\":null,\"build_essential\":null,\"installed_size\":\"9\",\"maintainer\":\"Equivs Dummy Package Generator <root@bd208d733cce>\",\"original_maintainer\":null,\"description\":\"Geirrodr\\n Geirrodr was a jotunn and the father of the giantesses Gjalp and Greip.\",\"description_md5\":null,\"homepage\":null,\"built_using\":null,\"auto_built_package\":null,\"multi_arch\":\"foreign\",\"breaks\":null,\"conflicts\":null,\"depends\":null,\"recommends\":null,\"suggests\":null,\"enhances\":null,\"pre_depends\":null,\"provides\":null,\"replaces\":null}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/content/deb/packages/01a25cb6-05c4-72a7-9d05-cf9400781ba6/\",\"prn\":\"prn:deb.package:01a25cb6-05c4-72a7-9d05-cf9400781ba6\",\"pulp_created\":\"2026-12-09T21:29:22.628943Z\",\"pulp_last_updated\":\"2026-12-09T21:29:22.628954Z\",\"pulp_labels\":{},\"vuln_report\":null,\"artifact\":\"/pulp/api/v3/artifacts/01a25cb6-055c-72f3-838d-9efd2fde88cf/\",\"relative_path\":\"pool/g/geirrodr/geirrodr_1.0_armeb.deb\",\"md5\":null,\"sha1\":null,\"sha224\":\"4e7f5641b0c912087fdc42a99aa3226c984f38dc169f8387e4d36622\",\"sha256\":\"eb061a19af924d0add800ea5c86546d125f96454b45e60a541c205bdba5f6f6b\",\"sha384\":\"e44ba9043b39e09f7c086178e0fd51ef6bc61bcd40f6fb80d308b2e6cf025d34167f73906289dc771059813acae432af\",\"sha512\":\"6adf58df1e40469bac2a7ee2cb170c0aba7eab4ec3596250258b2bb15ab184165d85450d486d0f7ada1552c2bef5b06377049b8894417e8bd92c08f7f8785afc\",\"package\":\"geirrodr\",\"source\":null,\"version\":\"1.0\",\"architecture\":\"armeb\",\"section\":\"misc\",\"priority\":\"optional\",\"origin\":null,\"tag\":null,\"bugs\":null,\"essential\":null,\"build_essential\":null,\"installed_size\":\"9\",\"maintainer\":\"Equivs Dummy Package Generator <root@bd208d733cce>\",\"original_maintainer\":null,\"description\":\"Geirrodr\\n Geirrodr was a jotunn and the father of the giantesses Gjalp and Greip.\",\"description_md5\":null,\"homepage\":null,\"built_using\":null,\"auto_built_package\":null,\"multi_arch\":\"foreign\",\"breaks\":null,\"conflicts\":null,\"depends\":null,\"recommends\":null,\"suggests\":null,\"enhances\":null,\"pre_depends\":null,\"provides\":null,\"replaces\":null,\"signing_keys\":null,\"metadata_sha256\":\"e80a8f135ff15230dad0bd2eb04db11df77fb3eb479bf9d8213e30e206bbd194\"}]}"
                 }
             }
         }
