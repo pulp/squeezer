@@ -78,7 +78,7 @@ clean_%: FORCE $(MANIFEST) | tests/playbooks/vars/server.yaml
 
 test-setup: requirements-test.txt lower_bounds_constraints.lock | tests/playbooks/vars/server.yaml
 	pip install --upgrade pip
-ifeq ($(LOWER_BOUNDS), "true")
+ifeq ($(LOWER_BOUNDS),true)
 	pip install -r requirements-test.txt -c lower_bounds_constraints.lock
 else
 	pip install -r requirements-test.txt

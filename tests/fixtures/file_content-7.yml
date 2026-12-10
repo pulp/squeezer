@@ -8,7 +8,7 @@
                 "body": null,
                 "headers": {
                     "User-Agent": [
-                        "Squeezer/0.4.0-dev"
+                        "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
                         "gzip, deflate"
@@ -27,23 +27,11 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Server": [
-                        "nginx/1.22.1"
-                    ],
-                    "Connection": [
-                        "keep-alive"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
-                    ],
-                    "X-Frame-Options": [
-                        "DENY"
+                    "Correlation-ID": [
+                        "42db3958486c4e9db7c10297e2b9559b"
                     ],
                     "Cross-Origin-Opener-Policy": [
                         "same-origin"
-                    ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
                     ],
                     "X-Content-Type-Options": [
                         "nosniff"
@@ -51,24 +39,36 @@
                     "Referrer-Policy": [
                         "same-origin"
                     ],
-                    "Correlation-ID": [
-                        "25726d8b566a466b831c24ab9d3834af"
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:31:01 GMT"
                     ],
-                    "Content-Length": [
-                        "856"
-                    ],
-                    "Vary": [
-                        "Accept"
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
                     ],
                     "Content-Type": [
                         "application/json"
                     ],
-                    "Date": [
-                        "Mon, 01 Jun 2026 14:06:09 GMT"
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Length": [
+                        "856"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Vary": [
+                        "Accept"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/content/file/files/019e8381-79d1-76d0-b8ff-60d4bb8a802f/\",\"prn\":\"prn:file.filecontent:019e8381-79d1-76d0-b8ff-60d4bb8a802f\",\"pulp_created\":\"2026-06-01T14:06:01.170696Z\",\"pulp_last_updated\":\"2026-06-01T14:06:01.170707Z\",\"pulp_labels\":{},\"vuln_report\":null,\"artifact\":\"/pulp/api/v3/artifacts/019e8381-7940-7a9b-afda-f3d45d029eda/\",\"relative_path\":\"data/file1.txt\",\"md5\":null,\"sha1\":null,\"sha224\":\"a53f9c243fefab0a8f03533169142418d6745cc3008965062075e3e9\",\"sha256\":\"9a09346843b8532b895e61f9d9df434ff2f8592b31bfbea72ed09cc97cbe33ee\",\"sha384\":\"39b413081f02328f5d2bca372f5419748125fff339e524a0f87c6859f9a3abff58e8820c188c54c50410adba8e586086\",\"sha512\":\"ff4f742b9c759a14632560cbbf71582842743b5a800090de939d570bbfb67c0e7bb99aa810f089db03cf606e2faf4d83b3892f819b3c4515cca7132ef157e116\"}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/content/file/files/01a25cb7-6378-77ea-94ee-650439092e07/\",\"prn\":\"prn:file.filecontent:01a25cb7-6378-77ea-94ee-650439092e07\",\"pulp_created\":\"2026-12-09T21:30:52.152687Z\",\"pulp_last_updated\":\"2026-12-09T21:30:52.152694Z\",\"pulp_labels\":{},\"vuln_report\":null,\"artifact\":\"/pulp/api/v3/artifacts/01a25cb7-6307-76c3-b748-c1e2b18676ef/\",\"relative_path\":\"data/file1.txt\",\"md5\":null,\"sha1\":null,\"sha224\":\"a53f9c243fefab0a8f03533169142418d6745cc3008965062075e3e9\",\"sha256\":\"9a09346843b8532b895e61f9d9df434ff2f8592b31bfbea72ed09cc97cbe33ee\",\"sha384\":\"39b413081f02328f5d2bca372f5419748125fff339e524a0f87c6859f9a3abff58e8820c188c54c50410adba8e586086\",\"sha512\":\"ff4f742b9c759a14632560cbbf71582842743b5a800090de939d570bbfb67c0e7bb99aa810f089db03cf606e2faf4d83b3892f819b3c4515cca7132ef157e116\"}]}"
                 }
             }
         }

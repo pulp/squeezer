@@ -8,7 +8,7 @@
                 "body": null,
                 "headers": {
                     "User-Agent": [
-                        "Squeezer/0.4.0-dev"
+                        "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
                         "gzip, deflate"
@@ -27,48 +27,48 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Content-Length": [
-                        "800"
-                    ],
                     "Allow": [
                         "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "Correlation-ID": [
-                        "42778d467e6343a79d6debac51b57001"
                     ],
                     "X-Frame-Options": [
                         "DENY"
                     ],
-                    "X-Content-Type-Options": [
-                        "nosniff"
-                    ],
                     "Access-Control-Expose-Headers": [
                         "Correlation-ID"
-                    ],
-                    "Date": [
-                        "Mon, 01 Jun 2026 12:55:24 GMT"
-                    ],
-                    "Connection": [
-                        "keep-alive"
-                    ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "Server": [
-                        "nginx/1.22.1"
                     ],
                     "Vary": [
                         "Accept"
                     ],
-                    "Referrer-Policy": [
-                        "same-origin"
+                    "Content-Type": [
+                        "application/json"
                     ],
                     "Cross-Origin-Opener-Policy": [
                         "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Length": [
+                        "800"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-ID": [
+                        "125e4abe38d14516b1901091abffaad0"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:28:10 GMT"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/artifacts/019e8340-d271-78e1-bc44-ece7bcdd16d1/\",\"prn\":\"prn:core.artifact:019e8340-d271-78e1-bc44-ece7bcdd16d1\",\"pulp_created\":\"2026-06-01T12:55:24.018033Z\",\"pulp_last_updated\":\"2026-06-01T12:55:24.018044Z\",\"file\":\"artifact/c4/aca32864436a55dd96b60917b04b84ad22dd2765937129234b22782b9d4fd7\",\"size\":1049600,\"md5\":null,\"sha1\":null,\"sha224\":\"bfba29a479f1bd11d35b7122e16bf88f672a7eb9d41c88c229fbc3e5\",\"sha256\":\"c4aca32864436a55dd96b60917b04b84ad22dd2765937129234b22782b9d4fd7\",\"sha384\":\"c0ef7ed5e3abbf74c83c9f65d69835d513e2a3ab2dafaba149eb0054327535cf0d3cfd1c6925d4142624a543e3000144\",\"sha512\":\"884b6ec520cf21e1d8625235ddfa0670e15c3ddb30fd3c89117c1d2213507448a87a713fb355a51aad84e31a6adae696d0f6166dfa222589fc67b395aa657899\"}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/artifacts/01a25cb4-e894-746f-99a1-726eadc5627e/\",\"prn\":\"prn:core.artifact:01a25cb4-e894-746f-99a1-726eadc5627e\",\"pulp_created\":\"2026-12-09T21:28:09.621140Z\",\"pulp_last_updated\":\"2026-12-09T21:28:09.621146Z\",\"file\":\"artifact/c4/aca32864436a55dd96b60917b04b84ad22dd2765937129234b22782b9d4fd7\",\"size\":1049600,\"md5\":null,\"sha1\":null,\"sha224\":\"bfba29a479f1bd11d35b7122e16bf88f672a7eb9d41c88c229fbc3e5\",\"sha256\":\"c4aca32864436a55dd96b60917b04b84ad22dd2765937129234b22782b9d4fd7\",\"sha384\":\"c0ef7ed5e3abbf74c83c9f65d69835d513e2a3ab2dafaba149eb0054327535cf0d3cfd1c6925d4142624a543e3000144\",\"sha512\":\"884b6ec520cf21e1d8625235ddfa0670e15c3ddb30fd3c89117c1d2213507448a87a713fb355a51aad84e31a6adae696d0f6166dfa222589fc67b395aa657899\"}]}"
                 }
             }
         }

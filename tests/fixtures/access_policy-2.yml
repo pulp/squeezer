@@ -1,102 +1,156 @@
-interactions:
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      User-Agent:
-      - Squeezer/0.0.17-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/access_policies/?viewset_name=tasks&offset=0&limit=1
-  response:
-    body:
-      string: '{"count":1,"next":null,"previous":null,"results":[{"pulp_href":"/pulp/api/v3/access_policies/c57a9dca-3213-443b-8287-838034c5d239/","pulp_created":"2024-08-27T07:46:20.142150Z","pulp_last_updated":"2024-08-28T12:24:15.909555Z","permissions_assignment":[{"function":"add_roles_for_object_creator","parameters":{"roles":"core.task_owner"},"permissions":null}],"creation_hooks":[{"function":"add_roles_for_object_creator","parameters":{"roles":"core.task_owner"},"permissions":null}],"statements":[{"action":["list"],"effect":"allow","principal":"authenticated"},{"action":["retrieve","my_permissions"],"effect":"allow","condition":"has_model_or_domain_or_obj_perms:core.view_task","principal":"authenticated"},{"action":["profile_artifacts"],"effect":"allow","condition":"has_model_or_domain_or_obj_perms:core.view_task_profile_artifacts","principal":"authenticated"},{"action":["destroy"],"effect":"allow","condition":"has_model_or_domain_or_obj_perms:core.delete_task","principal":"authenticated"},{"action":["update","partial_update"],"effect":"allow","condition":"has_model_or_domain_or_obj_perms:core.change_task","principal":"authenticated"},{"action":["purge"],"effect":"allow","principal":"authenticated"},{"action":["list_roles","add_role","remove_role"],"effect":"allow","condition":"has_model_or_domain_or_obj_perms:core.manage_roles_task","principal":"authenticated"}],"viewset_name":"tasks","customized":true,"queryset_scoping":{"function":"scope_queryset"}}]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '1471'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - bce6cac58b454dd7992d820a9a18b222
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Wed, 28 Aug 2024 12:49:36 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: '{"statements": [{"action": ["list"], "principal": "authenticated", "effect":
-      "allow"}, {"action": ["retrieve"], "principal": "authenticated", "condition":
-      "has_model_or_obj_perms:core.view_task", "effect": "allow"}]}'
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '216'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - bce6cac58b454dd7992d820a9a18b222
-      User-Agent:
-      - Squeezer/0.0.17-dev
-    method: PATCH
-    uri: http://pulp.example.org/pulp/api/v3/access_policies/c57a9dca-3213-443b-8287-838034c5d239/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/access_policies/c57a9dca-3213-443b-8287-838034c5d239/","pulp_created":"2024-08-27T07:46:20.142150Z","pulp_last_updated":"2024-08-28T12:49:36.490177Z","permissions_assignment":[{"function":"add_roles_for_object_creator","parameters":{"roles":"core.task_owner"},"permissions":null}],"creation_hooks":[{"function":"add_roles_for_object_creator","parameters":{"roles":"core.task_owner"},"permissions":null}],"statements":[{"action":["list"],"principal":"authenticated","effect":"allow"},{"action":["retrieve"],"principal":"authenticated","condition":"has_model_or_obj_perms:core.view_task","effect":"allow"}],"viewset_name":"tasks","customized":true,"queryset_scoping":{"function":"scope_queryset"}}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PUT, PATCH, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '722'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - bce6cac58b454dd7992d820a9a18b222
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Wed, 28 Aug 2024 12:49:36 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-version: 1
+{
+    "version": 1,
+    "interactions": [
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/access_policies/?viewset_name=tasks&offset=0&limit=1",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:26:12 GMT"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Correlation-ID": [
+                        "c6769131ebbe43c2be8b216326308fbe"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Allow": [
+                        "GET, HEAD, OPTIONS"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Content-Length": [
+                        "1381"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ]
+                },
+                "body": {
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/access_policies/01a25cb1-d5ec-75d6-b350-eb903a855c74/\",\"prn\":\"prn:core.accesspolicy:01a25cb1-d5ec-75d6-b350-eb903a855c74\",\"pulp_created\":\"2026-12-09T21:24:48.236722Z\",\"pulp_last_updated\":\"2026-12-09T21:24:48.236725Z\",\"permissions_assignment\":[{\"function\":\"add_roles_for_object_creator\",\"parameters\":{\"roles\":\"core.task_owner\"}}],\"creation_hooks\":[{\"function\":\"add_roles_for_object_creator\",\"parameters\":{\"roles\":\"core.task_owner\"}}],\"statements\":[{\"action\":[\"list\",\"retrieve\",\"my_permissions\"],\"effect\":\"allow\",\"principal\":\"authenticated\"},{\"action\":[\"profile_artifacts\"],\"effect\":\"allow\",\"condition\":\"has_model_or_domain_or_obj_perms:core.view_task_profile_artifacts\",\"principal\":\"authenticated\"},{\"action\":[\"destroy\"],\"effect\":\"allow\",\"condition\":\"has_model_or_domain_or_obj_perms:core.delete_task\",\"principal\":\"authenticated\"},{\"action\":[\"update\",\"partial_update\"],\"effect\":\"allow\",\"condition\":\"has_model_or_domain_or_obj_perms:core.change_task\",\"principal\":\"authenticated\"},{\"action\":[\"purge\"],\"effect\":\"allow\",\"principal\":\"authenticated\"},{\"action\":[\"list_roles\",\"add_role\",\"remove_role\"],\"effect\":\"allow\",\"condition\":\"has_model_or_domain_or_obj_perms:core.manage_roles_task\",\"principal\":\"authenticated\"}],\"viewset_name\":\"tasks\",\"customized\":false,\"queryset_scoping\":{\"function\":\"scope_queryset\"}}]}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "PATCH",
+                "uri": "http://pulp.example.org/pulp/api/v3/access_policies/01a25cb1-d5ec-75d6-b350-eb903a855c74/",
+                "body": "{\"statements\": [{\"action\": [\"list\"], \"principal\": \"authenticated\", \"effect\": \"allow\"}, {\"action\": [\"retrieve\"], \"principal\": \"authenticated\", \"condition\": \"has_model_or_obj_perms:core.view_task\", \"effect\": \"allow\"}]}",
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "c6769131ebbe43c2be8b216326308fbe"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Content-Length": [
+                        "216"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:26:12 GMT"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Correlation-ID": [
+                        "c6769131ebbe43c2be8b216326308fbe"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Allow": [
+                        "GET, PUT, PATCH, HEAD, OPTIONS"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Content-Length": [
+                        "751"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ]
+                },
+                "body": {
+                    "string": "{\"pulp_href\":\"/pulp/api/v3/access_policies/01a25cb1-d5ec-75d6-b350-eb903a855c74/\",\"prn\":\"prn:core.accesspolicy:01a25cb1-d5ec-75d6-b350-eb903a855c74\",\"pulp_created\":\"2026-12-09T21:24:48.236722Z\",\"pulp_last_updated\":\"2026-12-09T21:26:12.564589Z\",\"permissions_assignment\":[{\"function\":\"add_roles_for_object_creator\",\"parameters\":{\"roles\":\"core.task_owner\"}}],\"creation_hooks\":[{\"function\":\"add_roles_for_object_creator\",\"parameters\":{\"roles\":\"core.task_owner\"}}],\"statements\":[{\"action\":[\"list\"],\"principal\":\"authenticated\",\"effect\":\"allow\"},{\"action\":[\"retrieve\"],\"principal\":\"authenticated\",\"condition\":\"has_model_or_obj_perms:core.view_task\",\"effect\":\"allow\"}],\"viewset_name\":\"tasks\",\"customized\":true,\"queryset_scoping\":{\"function\":\"scope_queryset\"}}"
+                }
+            }
+        }
+    ]
+}

@@ -4,10 +4,21 @@ import sys
 
 import ansible_runner
 import pytest
+from packaging.version import Version
+from pulp_glue.common import __version__ as pulp_glue_version
 
 TEST_NAMES = [name[:-5] for name in os.listdir("tests/playbooks") if name.endswith(".yaml")]
 
 IGNORED_WARNINGS = []
+
+# Recorded with pulp-glue 0.41, which adds "repository_version": null to these
+# distribution requests; older pulp-glue cannot replay them, only run them live.
+NEEDS_GLUE_0_41_TO_REPLAY = {"file_distribution", "rpm_distribution"}
+
+
+def skip_unreplayable(test_name):
+    if test_name in NEEDS_GLUE_0_41_TO_REPLAY and Version(pulp_glue_version) < Version("0.41"):
+        pytest.skip(f"The {test_name} cassettes need pulp-glue>=0.41 to replay.")
 
 
 # Clean environment from anything that could cause encoding problems
@@ -74,6 +85,8 @@ def test_playbook(tmp_path, test_name, vcrmode, pulp_container_log):
         run = run_playbook(tmp_path, test_name)
     else:
         record = vcrmode == "record"
+        if not record:
+            skip_unreplayable(test_name)
         run = run_playbook_vcr(tmp_path, test_name, record=record)
     assert run.rc == 0
 
@@ -91,5 +104,6 @@ def test_check_mode(tmp_path, test_name, vcrmode):
     assert vcrmode == "replay", "Check-mode tests only work in replay."
     if test_name == "repair":
         pytest.skip("Repair does not allow check_mode operationt.")
+    skip_unreplayable(test_name)
     run = run_playbook_vcr(tmp_path, test_name, check_mode=True)
     assert run.rc == 0

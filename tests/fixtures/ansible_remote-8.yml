@@ -1,106 +1,159 @@
-interactions:
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      User-Agent:
-      - Squeezer/0.0.17-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/remotes/ansible/collection/?name=test_ansible_collection_remote&offset=0&limit=1
-  response:
-    body:
-      string: '{"count":0,"next":null,"previous":null,"results":[]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, POST, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '52'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - f332cc1f205243319aa3808ae6884d75
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Wed, 28 Aug 2024 12:51:43 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: '{"auth_url": "https://example.org", "token": "1234-5678", "sync_dependencies":
-      true, "signed_only": true, "requirements_file": "collections:\n  - testing.ansible_testing_content",
-      "url": "https://galaxy-dev.ansible.com/", "proxy_url": "http://proxy.int:3128",
-      "name": "test_ansible_collection_remote"}'
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '301'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - f332cc1f205243319aa3808ae6884d75
-      User-Agent:
-      - Squeezer/0.0.17-dev
-    method: POST
-    uri: http://pulp.example.org/pulp/api/v3/remotes/ansible/collection/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/remotes/ansible/collection/0191990a-bd6f-7847-a24e-0cb560ee804c/","pulp_created":"2024-08-28T12:51:43.599840Z","pulp_last_updated":"2024-08-28T12:51:43.599854Z","name":"test_ansible_collection_remote","url":"https://galaxy-dev.ansible.com/","ca_cert":null,"client_cert":null,"tls_validation":true,"proxy_url":"http://proxy.int:3128","pulp_labels":{},"download_concurrency":null,"max_retries":null,"policy":"immediate","total_timeout":null,"connect_timeout":null,"sock_connect_timeout":null,"sock_read_timeout":null,"headers":null,"rate_limit":null,"hidden_fields":[{"name":"client_key","is_set":false},{"name":"proxy_username","is_set":false},{"name":"proxy_password","is_set":false},{"name":"username","is_set":false},{"name":"password","is_set":false},{"name":"token","is_set":true}],"requirements_file":"collections:\n  -
-        testing.ansible_testing_content","auth_url":"https://example.org","sync_dependencies":true,"signed_only":true,"last_sync_task":null}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, POST, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '984'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - f332cc1f205243319aa3808ae6884d75
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Wed, 28 Aug 2024 12:51:43 GMT
-      Location:
-      - /pulp/api/v3/remotes/ansible/collection/0191990a-bd6f-7847-a24e-0cb560ee804c/
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 201
-      message: Created
-version: 1
+{
+    "version": 1,
+    "interactions": [
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/remotes/ansible/collection/?name=test_ansible_collection_remote&offset=0&limit=1",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Content-Length": [
+                        "52"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Correlation-ID": [
+                        "7bc1aaa42a864283be4fa84a4180f5c5"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:26:42 GMT"
+                    ]
+                },
+                "body": {
+                    "string": "{\"count\":0,\"next\":null,\"previous\":null,\"results\":[]}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "POST",
+                "uri": "http://pulp.example.org/pulp/api/v3/remotes/ansible/collection/",
+                "body": "{\"auth_url\": \"https://example.org\", \"token\": \"1234-5678\", \"sync_dependencies\": true, \"signed_only\": true, \"requirements_file\": \"collections:\\n  - testing.ansible_testing_content\", \"url\": \"https://galaxy-dev.ansible.com/\", \"proxy_url\": \"http://proxy.int:3128\", \"name\": \"test_ansible_collection_remote\"}",
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "7bc1aaa42a864283be4fa84a4180f5c5"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Content-Length": [
+                        "301"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 201,
+                    "message": "Created"
+                },
+                "headers": {
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Location": [
+                        "/pulp/api/v3/remotes/ansible/collection/01a25cb3-95f4-72e1-b00c-33156c858f00/"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Content-Length": [
+                        "1087"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Correlation-ID": [
+                        "7bc1aaa42a864283be4fa84a4180f5c5"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:26:42 GMT"
+                    ]
+                },
+                "body": {
+                    "string": "{\"pulp_href\":\"/pulp/api/v3/remotes/ansible/collection/01a25cb3-95f4-72e1-b00c-33156c858f00/\",\"prn\":\"prn:ansible.collectionremote:01a25cb3-95f4-72e1-b00c-33156c858f00\",\"pulp_created\":\"2026-12-09T21:26:42.933085Z\",\"pulp_last_updated\":\"2026-12-09T21:26:42.933094Z\",\"name\":\"test_ansible_collection_remote\",\"url\":\"https://galaxy-dev.ansible.com/\",\"pulp_labels\":{},\"policy\":\"immediate\",\"hidden_fields\":[{\"name\":\"client_key\",\"is_set\":false},{\"name\":\"proxy_username\",\"is_set\":false},{\"name\":\"proxy_password\",\"is_set\":false},{\"name\":\"username\",\"is_set\":false},{\"name\":\"password\",\"is_set\":false},{\"name\":\"token\",\"is_set\":true}],\"ca_cert\":null,\"client_cert\":null,\"tls_validation\":true,\"proxy_url\":\"http://proxy.int:3128\",\"max_retries\":null,\"total_timeout\":null,\"connect_timeout\":null,\"sock_connect_timeout\":null,\"sock_read_timeout\":null,\"headers\":null,\"download_concurrency\":null,\"rate_limit\":null,\"requirements_file\":\"collections:\\n  - testing.ansible_testing_content\",\"auth_url\":\"https://example.org\",\"sync_dependencies\":true,\"signed_only\":true,\"sync_highest_versions\":null,\"last_sync_task\":null}"
+                }
+            }
+        }
+    ]
+}

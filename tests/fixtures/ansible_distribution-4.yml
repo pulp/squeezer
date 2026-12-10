@@ -1,146 +1,227 @@
-interactions:
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      User-Agent:
-      - Squeezer/0.0.14-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/distributions/ansible/ansible/?name=test_ansible_distribution&offset=0&limit=1
-  response:
-    body:
-      string: '{"count":1,"next":null,"previous":null,"results":[{"pulp_href":"/pulp/api/v3/distributions/ansible/ansible/018b7205-c835-7440-8042-29649b11a881/","pulp_created":"2023-10-27T16:44:23.478102Z","base_path":"test_ansible_base_path","content_guard":"/pulp/api/v3/contentguards/certguard/x509/018b7205-b458-7c70-9782-f47a6b17f87c/","name":"test_ansible_distribution","repository":"/pulp/api/v3/repositories/ansible/ansible/018b7205-9e11-7dcf-9693-931c475a2bf1/","repository_version":null,"client_url":"https://c8b4dcdca1bc/pulp_ansible/galaxy/test_ansible_base_path/","pulp_labels":{}}]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, POST, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '581'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - 9512bc56901e44b5b371729547ebd99a
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Fri, 27 Oct 2023 16:44:26 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '0'
-      Correlation-ID:
-      - 9512bc56901e44b5b371729547ebd99a
-      User-Agent:
-      - Squeezer/0.0.14-dev
-    method: DELETE
-    uri: http://pulp.example.org/pulp/api/v3/distributions/ansible/ansible/018b7205-c835-7440-8042-29649b11a881/
-  response:
-    body:
-      string: '{"task":"/pulp/api/v3/tasks/018b7205-d357-7cae-ab2b-5fcfb3146e84/"}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PUT, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '67'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - 9512bc56901e44b5b371729547ebd99a
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Fri, 27 Oct 2023 16:44:26 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 202
-      message: Accepted
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Correlation-ID:
-      - 9512bc56901e44b5b371729547ebd99a
-      User-Agent:
-      - Squeezer/0.0.14-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/tasks/018b7205-d357-7cae-ab2b-5fcfb3146e84/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/tasks/018b7205-d357-7cae-ab2b-5fcfb3146e84/","pulp_created":"2023-10-27T16:44:26.328022Z","state":"completed","name":"pulpcore.app.tasks.base.general_delete","logging_cid":"9512bc56901e44b5b371729547ebd99a","created_by":"/pulp/api/v3/users/1/","started_at":"2023-10-27T16:44:26.335708Z","finished_at":"2023-10-27T16:44:26.351362Z","error":null,"worker":null,"parent_task":null,"child_tasks":[],"task_group":null,"progress_reports":[],"created_resources":[],"reserved_resources_record":["/api/v3/distributions/","shared:/pulp/api/v3/domains/018b714e-f6d0-72b7-b879-762ff25bb37b/"]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '607'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - 9512bc56901e44b5b371729547ebd99a
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Fri, 27 Oct 2023 16:44:26 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-version: 1
+{
+    "version": 1,
+    "interactions": [
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/distributions/ansible/ansible/?name=test_ansible_distribution&offset=0&limit=1",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Content-Length": [
+                        "841"
+                    ],
+                    "Correlation-ID": [
+                        "f243c2b0e8794b919bcf290abd85f47a"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:26:28 GMT"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ]
+                },
+                "body": {
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/distributions/ansible/ansible/01a25cb3-5317-702d-8ab8-51c1d7f4fbd1/\",\"prn\":\"prn:ansible.ansibledistribution:01a25cb3-5317-702d-8ab8-51c1d7f4fbd1\",\"pulp_created\":\"2026-12-09T21:26:25.816372Z\",\"pulp_last_updated\":\"2026-12-09T21:26:25.816379Z\",\"base_path\":\"test_ansible_base_path\",\"content_guard\":\"/pulp/api/v3/contentguards/certguard/x509/01a25cb3-4b5b-7682-86e2-1893bf5601f9/\",\"content_guard_prn\":\"prn:certguard.x509certguard:01a25cb3-4b5b-7682-86e2-1893bf5601f9\",\"no_content_change_since\":null,\"hidden\":false,\"pulp_labels\":{},\"name\":\"test_ansible_distribution\",\"repository\":\"/pulp/api/v3/repositories/ansible/ansible/01a25cb3-2f90-7534-baa0-a12fdff5f96c/\",\"repository_version\":null,\"client_url\":\"https://ec69e0b4c83b/pulp_ansible/galaxy/test_ansible_base_path/\"}]}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "DELETE",
+                "uri": "http://pulp.example.org/pulp/api/v3/distributions/ansible/ansible/01a25cb3-5317-702d-8ab8-51c1d7f4fbd1/",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "f243c2b0e8794b919bcf290abd85f47a"
+                    ],
+                    "Content-Length": [
+                        "0"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 202,
+                    "message": "Accepted"
+                },
+                "headers": {
+                    "Content-Length": [
+                        "67"
+                    ],
+                    "Correlation-ID": [
+                        "f243c2b0e8794b919bcf290abd85f47a"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:26:28 GMT"
+                    ],
+                    "Allow": [
+                        "GET, PUT, PATCH, DELETE, HEAD, OPTIONS"
+                    ]
+                },
+                "body": {
+                    "string": "{\"task\":\"/pulp/api/v3/tasks/01a25cb3-5f70-720a-a828-8c1b44bc392f/\"}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/tasks/01a25cb3-5f70-720a-a828-8c1b44bc392f/",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "f243c2b0e8794b919bcf290abd85f47a"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Content-Length": [
+                        "936"
+                    ],
+                    "Correlation-ID": [
+                        "f243c2b0e8794b919bcf290abd85f47a"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:26:29 GMT"
+                    ],
+                    "Allow": [
+                        "GET, PATCH, DELETE, HEAD, OPTIONS"
+                    ]
+                },
+                "body": {
+                    "string": "{\"pulp_href\":\"/pulp/api/v3/tasks/01a25cb3-5f70-720a-a828-8c1b44bc392f/\",\"prn\":\"prn:core.task:01a25cb3-5f70-720a-a828-8c1b44bc392f\",\"pulp_created\":\"2026-12-09T21:26:28.978022Z\",\"pulp_last_updated\":\"2026-12-09T21:26:28.976271Z\",\"state\":\"completed\",\"name\":\"pulpcore.app.tasks.base.ageneral_delete\",\"logging_cid\":\"f243c2b0e8794b919bcf290abd85f47a\",\"created_by\":\"/pulp/api/v3/users/1/\",\"unblocked_at\":\"2026-12-09T21:26:28.992600Z\",\"started_at\":\"2026-12-09T21:26:29.010305Z\",\"finished_at\":\"2026-12-09T21:26:29.026441Z\",\"error\":null,\"worker\":null,\"parent_task\":null,\"child_tasks\":[],\"task_group\":null,\"progress_reports\":[],\"created_resources\":[],\"created_resource_prns\":[],\"reserved_resources_record\":[\"prn:ansible.ansibledistribution:01a25cb3-5317-702d-8ab8-51c1d7f4fbd1\",\"shared:prn:core.domain:6c4fcc42-d1db-4913-b6d0-0f1cc1904ab7\"],\"result\":{\"core.UserRole\":1,\"core.Distribution\":1,\"ansible.AnsibleDistribution\":1},\"pulp_api_version\":\"v3\"}"
+                }
+            }
+        }
+    ]
+}

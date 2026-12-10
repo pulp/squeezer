@@ -8,12 +8,18 @@ from packaging.requirements import Requirement
 from packaging.specifiers import SpecifierSet
 from packaging.version import Version
 
+# A requirement quoted in a TOML array, like `  "pulp-glue>=0.39.5,<0.42",`.
+QUOTED_REQUIREMENT = re.compile(r'(\s*")([^"]+)(",?\s*)')
+
 
 def fix_requirements_file(path: Path, check: bool, specs: t.Dict[str, SpecifierSet]) -> None:
     changed = False
     lines = path.read_text().split("\n")
     for name, specifier in specs.items():
         for num, line in enumerate(lines):
+            prefix, suffix = "", ""
+            if quoted := QUOTED_REQUIREMENT.fullmatch(line):
+                prefix, line, suffix = quoted.groups()
             try:
                 requirement = Requirement(line)
             except Exception:
@@ -28,7 +34,7 @@ def fix_requirements_file(path: Path, check: bool, specs: t.Dict[str, SpecifierS
                 else:
                     print(f"Update {path}.")
                     requirement.specifier = specifier
-                    lines[num] = str(requirement)
+                    lines[num] = f"{prefix}{requirement}{suffix}"
                     changed = True
                     break
         else:
@@ -45,6 +51,7 @@ def main(check: bool) -> None:
     pulp_glue_path = Path("plugins/module_utils/pulp_glue.py")
     requirements_path = Path("requirements-test.txt")
     lower_bounds_path = Path("lower_bounds_constraints.lock")
+    pyproject_path = Path("pyproject.toml")
 
     version_spec_regex = {
         "pulp-glue": re.compile(r"^\s*GLUE_VERSION_SPEC\s*=\s*\"(.*)\"$"),
@@ -84,6 +91,7 @@ def main(check: bool) -> None:
             sys.exit(1)
 
     fix_requirements_file(requirements_path, check, version_specs)
+    fix_requirements_file(pyproject_path, check, version_specs)
     fix_requirements_file(lower_bounds_path, check, lower_bounds_specs)
 
 

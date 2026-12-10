@@ -1,146 +1,227 @@
-interactions:
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      User-Agent:
-      - Squeezer/0.1.0-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/distributions/deb/apt/?name=test_deb_distribution&offset=0&limit=1
-  response:
-    body:
-      string: '{"count":1,"next":null,"previous":null,"results":[{"pulp_href":"/pulp/api/v3/distributions/deb/apt/0194a2a5-0d27-7d6f-87d5-7cd558a4b552/","prn":"prn:deb.aptdistribution:0194a2a5-0d27-7d6f-87d5-7cd558a4b552","pulp_created":"2025-01-26T12:45:13.384159Z","pulp_last_updated":"2025-01-26T12:45:13.384168Z","base_path":"test_deb_base_path","base_url":"http://localhost:8080/pulp/content/test_deb_base_path/","content_guard":"/pulp/api/v3/contentguards/certguard/x509/0194a271-24e6-76d8-8052-3b5fc64c3884/","no_content_change_since":"2025-01-26T12:45:13.384168Z","hidden":false,"pulp_labels":{},"name":"test_deb_distribution","repository":null,"publication":"/pulp/api/v3/publications/deb/apt/0194a2a4-f6fb-731d-9f00-10529f77441c/"}]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, POST, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '728'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - cc4054714e08430e94f9874ab5462798
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Sun, 26 Jan 2025 12:45:15 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '0'
-      Correlation-Id:
-      - cc4054714e08430e94f9874ab5462798
-      User-Agent:
-      - Squeezer/0.1.0-dev
-    method: DELETE
-    uri: http://pulp.example.org/pulp/api/v3/distributions/deb/apt/0194a2a5-0d27-7d6f-87d5-7cd558a4b552/
-  response:
-    body:
-      string: '{"task":"/pulp/api/v3/tasks/0194a2a5-1704-7b57-a5ff-20d02fc338b3/"}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PUT, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '67'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - cc4054714e08430e94f9874ab5462798
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Sun, 26 Jan 2025 12:45:15 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 202
-      message: Accepted
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Correlation-Id:
-      - cc4054714e08430e94f9874ab5462798
-      User-Agent:
-      - Squeezer/0.1.0-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/tasks/0194a2a5-1704-7b57-a5ff-20d02fc338b3/
-  response:
-    body:
-      string: '{"pulp_href":"/pulp/api/v3/tasks/0194a2a5-1704-7b57-a5ff-20d02fc338b3/","prn":"prn:core.task:0194a2a5-1704-7b57-a5ff-20d02fc338b3","pulp_created":"2025-01-26T12:45:15.909104Z","pulp_last_updated":"2025-01-26T12:45:15.909115Z","state":"completed","name":"pulpcore.app.tasks.base.general_delete","logging_cid":"cc4054714e08430e94f9874ab5462798","created_by":"/pulp/api/v3/users/1/","unblocked_at":"2025-01-26T12:45:15.919736Z","started_at":"2025-01-26T12:45:15.927987Z","finished_at":"2025-01-26T12:45:15.936482Z","error":null,"worker":null,"parent_task":null,"child_tasks":[],"task_group":null,"progress_reports":[],"created_resources":[],"reserved_resources_record":["pdrn:0194a25b-8114-7dfe-8f64-04c6d8e26465:distributions","shared:prn:core.domain:0194a25b-8114-7dfe-8f64-04c6d8e26465"]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, PATCH, DELETE, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '788'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - cc4054714e08430e94f9874ab5462798
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Sun, 26 Jan 2025 12:45:16 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-version: 1
+{
+    "version": 1,
+    "interactions": [
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/distributions/deb/apt/?name=test_deb_distribution&offset=0&limit=1",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Correlation-ID": [
+                        "ab1a5ca659544bb0b52459c022012577"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:29:12 GMT"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Content-Length": [
+                        "860"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ]
+                },
+                "body": {
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/distributions/deb/apt/01a25cb5-d22e-73bc-9d3e-31c51ef1bfc0/\",\"prn\":\"prn:deb.aptdistribution:01a25cb5-d22e-73bc-9d3e-31c51ef1bfc0\",\"pulp_created\":\"2026-12-09T21:29:09.423010Z\",\"pulp_last_updated\":\"2026-12-09T21:29:09.423017Z\",\"base_path\":\"test_deb_base_path\",\"base_url\":\"http://localhost:8080/pulp/content/test_deb_base_path/\",\"content_guard\":\"/pulp/api/v3/contentguards/certguard/x509/01a25cb5-ca99-75b2-a3ff-b746a03e7c00/\",\"content_guard_prn\":\"prn:certguard.x509certguard:01a25cb5-ca99-75b2-a3ff-b746a03e7c00\",\"no_content_change_since\":\"2026-12-09T21:29:09.423017Z\",\"hidden\":false,\"pulp_labels\":{},\"name\":\"test_deb_distribution\",\"repository\":null,\"repository_version\":null,\"publication\":\"/pulp/api/v3/publications/deb/apt/01a25cb5-c279-7547-b704-a0a90c3d8f30/\",\"checkpoint\":false}]}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "DELETE",
+                "uri": "http://pulp.example.org/pulp/api/v3/distributions/deb/apt/01a25cb5-d22e-73bc-9d3e-31c51ef1bfc0/",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "ab1a5ca659544bb0b52459c022012577"
+                    ],
+                    "Content-Length": [
+                        "0"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 202,
+                    "message": "Accepted"
+                },
+                "headers": {
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Correlation-ID": [
+                        "ab1a5ca659544bb0b52459c022012577"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Allow": [
+                        "GET, PUT, PATCH, DELETE, HEAD, OPTIONS"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:29:12 GMT"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Content-Length": [
+                        "67"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ]
+                },
+                "body": {
+                    "string": "{\"task\":\"/pulp/api/v3/tasks/01a25cb5-de53-73f4-87e5-3a4417ccf34e/\"}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/tasks/01a25cb5-de53-73f4-87e5-3a4417ccf34e/",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "ab1a5ca659544bb0b52459c022012577"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Correlation-ID": [
+                        "ab1a5ca659544bb0b52459c022012577"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Allow": [
+                        "GET, PATCH, DELETE, HEAD, OPTIONS"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:29:12 GMT"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Content-Length": [
+                        "920"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ]
+                },
+                "body": {
+                    "string": "{\"pulp_href\":\"/pulp/api/v3/tasks/01a25cb5-de53-73f4-87e5-3a4417ccf34e/\",\"prn\":\"prn:core.task:01a25cb5-de53-73f4-87e5-3a4417ccf34e\",\"pulp_created\":\"2026-12-09T21:29:12.532507Z\",\"pulp_last_updated\":\"2026-12-09T21:29:12.531499Z\",\"state\":\"completed\",\"name\":\"pulpcore.app.tasks.base.ageneral_delete\",\"logging_cid\":\"ab1a5ca659544bb0b52459c022012577\",\"created_by\":\"/pulp/api/v3/users/1/\",\"unblocked_at\":\"2026-12-09T21:29:12.543898Z\",\"started_at\":\"2026-12-09T21:29:12.547489Z\",\"finished_at\":\"2026-12-09T21:29:12.554903Z\",\"error\":null,\"worker\":null,\"parent_task\":null,\"child_tasks\":[],\"task_group\":null,\"progress_reports\":[],\"created_resources\":[],\"created_resource_prns\":[],\"reserved_resources_record\":[\"prn:deb.aptdistribution:01a25cb5-d22e-73bc-9d3e-31c51ef1bfc0\",\"shared:prn:core.domain:6c4fcc42-d1db-4913-b6d0-0f1cc1904ab7\"],\"result\":{\"core.UserRole\":1,\"core.Distribution\":1,\"deb.AptDistribution\":1},\"pulp_api_version\":\"v3\"}"
+                }
+            }
+        }
+    ]
+}

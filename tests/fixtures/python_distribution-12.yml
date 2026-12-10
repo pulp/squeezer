@@ -11,7 +11,7 @@
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -27,35 +27,8 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "X-Frame-Options": [
-                        "DENY"
-                    ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "Server": [
-                        "nginx/1.26.3"
-                    ],
-                    "X-Content-Type-Options": [
-                        "nosniff"
-                    ],
-                    "Referrer-Policy": [
-                        "same-origin"
-                    ],
-                    "Date": [
-                        "Sat, 05 Sep 2026 08:26:21 GMT"
-                    ],
-                    "Vary": [
-                        "Accept"
-                    ],
                     "Correlation-ID": [
-                        "245b05b505134e0795ab6227dcccb8c9"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
-                    ],
-                    "Content-Length": [
-                        "867"
+                        "6851860885634c4a982d1f79a5f6fd3d"
                     ],
                     "Connection": [
                         "keep-alive"
@@ -63,12 +36,39 @@
                     "Cross-Origin-Opener-Policy": [
                         "same-origin"
                     ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Content-Length": [
+                        "867"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:32:34 GMT"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
                     "Allow": [
                         "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/python/python/01a070ac-a3e8-70a3-a596-76550b09f671/\",\"prn\":\"prn:python.pythonrepository:01a070ac-a3e8-70a3-a596-76550b09f671\",\"pulp_created\":\"2026-09-05T08:25:57.481240Z\",\"pulp_last_updated\":\"2026-09-05T08:26:02.215605Z\",\"versions_href\":\"/pulp/api/v3/repositories/python/python/01a070ac-a3e8-70a3-a596-76550b09f671/versions/\",\"pulp_labels\":{},\"latest_version_href\":\"/pulp/api/v3/repositories/python/python/01a070ac-a3e8-70a3-a596-76550b09f671/versions/1/\",\"name\":\"test_python_repository\",\"description\":null,\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":false,\"allow_package_substitution\":true,\"error_on_reject\":true,\"blocklist_entries_href\":\"/pulp/api/v3/repositories/python/python/01a070ac-a3e8-70a3-a596-76550b09f671/blocklist_entries/\"}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/python/python/01a25cb8-ac42-77a8-8e52-7a31e6d314ea/\",\"prn\":\"prn:python.pythonrepository:01a25cb8-ac42-77a8-8e52-7a31e6d314ea\",\"pulp_created\":\"2026-12-09T21:32:16.323058Z\",\"pulp_last_updated\":\"2026-12-09T21:32:19.167519Z\",\"versions_href\":\"/pulp/api/v3/repositories/python/python/01a25cb8-ac42-77a8-8e52-7a31e6d314ea/versions/\",\"pulp_labels\":{},\"latest_version_href\":\"/pulp/api/v3/repositories/python/python/01a25cb8-ac42-77a8-8e52-7a31e6d314ea/versions/1/\",\"name\":\"test_python_repository\",\"description\":null,\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":false,\"allow_package_substitution\":true,\"error_on_reject\":true,\"blocklist_entries_href\":\"/pulp/api/v3/repositories/python/python/01a25cb8-ac42-77a8-8e52-7a31e6d314ea/blocklist_entries/\"}]}"
                 }
             }
         }

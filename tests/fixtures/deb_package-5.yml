@@ -11,7 +11,7 @@
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -27,62 +27,62 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Server": [
-                        "nginx/1.22.1"
-                    ],
-                    "Referrer-Policy": [
-                        "same-origin"
-                    ],
-                    "Vary": [
-                        "Accept"
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
                     ],
                     "X-Frame-Options": [
                         "DENY"
                     ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
-                    ],
-                    "Connection": [
-                        "keep-alive"
+                    "Content-Type": [
+                        "application/json"
                     ],
                     "Access-Control-Expose-Headers": [
                         "Correlation-ID"
                     ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Content-Length": [
+                        "917"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
                     "X-Content-Type-Options": [
                         "nosniff"
                     ],
-                    "Content-Length": [
-                        "762"
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Connection": [
+                        "keep-alive"
                     ],
                     "Correlation-ID": [
-                        "a051907cb40044fbb0a61abfd5684cc7"
-                    ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "Content-Type": [
-                        "application/json"
+                        "85121c1a2c8542c0b53926051875035c"
                     ],
                     "Date": [
-                        "Mon, 24 Aug 2026 09:43:50 GMT"
+                        "Wed, 09 Dec 2026 21:29:30 GMT"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/deb/apt/01a03327-7aca-7a61-93e3-9622c4b9d7bd/\",\"prn\":\"prn:deb.aptrepository:01a03327-7aca-7a61-93e3-9622c4b9d7bd\",\"pulp_created\":\"2026-08-24T09:43:40.491364Z\",\"pulp_last_updated\":\"2026-08-24T09:43:49.132614Z\",\"versions_href\":\"/pulp/api/v3/repositories/deb/apt/01a03327-7aca-7a61-93e3-9622c4b9d7bd/versions/\",\"pulp_labels\":{},\"latest_version_href\":\"/pulp/api/v3/repositories/deb/apt/01a03327-7aca-7a61-93e3-9622c4b9d7bd/versions/2/\",\"name\":\"test_deb_repository2\",\"description\":null,\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":false,\"publish_upstream_release_fields\":true,\"signing_service\":null,\"signing_service_release_overrides\":{}}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/repositories/deb/apt/01a25cb5-f91a-747a-9966-3f6168bd9538/\",\"prn\":\"prn:deb.aptrepository:01a25cb5-f91a-747a-9966-3f6168bd9538\",\"pulp_created\":\"2026-12-09T21:29:19.386273Z\",\"pulp_last_updated\":\"2026-12-09T21:29:27.564866Z\",\"versions_href\":\"/pulp/api/v3/repositories/deb/apt/01a25cb5-f91a-747a-9966-3f6168bd9538/versions/\",\"pulp_labels\":{},\"latest_version_href\":\"/pulp/api/v3/repositories/deb/apt/01a25cb5-f91a-747a-9966-3f6168bd9538/versions/2/\",\"name\":\"test_deb_repository2\",\"description\":null,\"retain_repo_versions\":null,\"retain_checkpoints\":null,\"remote\":null,\"autopublish\":false,\"publish_upstream_release_fields\":true,\"signing_service\":null,\"signing_service_release_overrides\":{},\"package_signing_fingerprint_release_overrides\":{},\"package_signing_service\":null,\"package_signing_fingerprint\":null,\"excluded_package_metadata_fields\":[]}]}"
                 }
             }
         },
         {
             "request": {
                 "method": "GET",
-                "uri": "http://pulp.example.org/pulp/api/v3/content/deb/packages/?repository_version=%2Fpulp%2Fapi%2Fv3%2Frepositories%2Fdeb%2Fapt%2F01a03327-7aca-7a61-93e3-9622c4b9d7bd%2Fversions%2F2%2F&offset=0&limit=1000",
+                "uri": "http://pulp.example.org/pulp/api/v3/content/deb/packages/?repository_version=%2Fpulp%2Fapi%2Fv3%2Frepositories%2Fdeb%2Fapt%2F01a25cb5-f91a-747a-9966-3f6168bd9538%2Fversions%2F2%2F&offset=0&limit=1000",
                 "body": null,
                 "headers": {
                     "User-Agent": [
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -91,7 +91,7 @@
                         "keep-alive"
                     ],
                     "Correlation-Id": [
-                        "a051907cb40044fbb0a61abfd5684cc7"
+                        "85121c1a2c8542c0b53926051875035c"
                     ]
                 }
             },
@@ -101,44 +101,44 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Server": [
-                        "nginx/1.22.1"
-                    ],
-                    "Referrer-Policy": [
-                        "same-origin"
-                    ],
-                    "Vary": [
-                        "Accept"
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
                     ],
                     "X-Frame-Options": [
                         "DENY"
                     ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
-                    ],
-                    "Connection": [
-                        "keep-alive"
+                    "Content-Type": [
+                        "application/json"
                     ],
                     "Access-Control-Expose-Headers": [
                         "Correlation-ID"
                     ],
-                    "X-Content-Type-Options": [
-                        "nosniff"
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
                     ],
                     "Content-Length": [
                         "52"
                     ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
                     "Correlation-ID": [
-                        "a051907cb40044fbb0a61abfd5684cc7"
-                    ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "Content-Type": [
-                        "application/json"
+                        "85121c1a2c8542c0b53926051875035c"
                     ],
                     "Date": [
-                        "Mon, 24 Aug 2026 09:43:50 GMT"
+                        "Wed, 09 Dec 2026 21:29:30 GMT"
                     ]
                 },
                 "body": {

@@ -11,7 +11,7 @@
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -27,44 +27,44 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Server": [
-                        "nginx/1.26.3"
-                    ],
-                    "Vary": [
-                        "Accept"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
-                    ],
-                    "Connection": [
-                        "keep-alive"
-                    ],
-                    "X-Content-Type-Options": [
-                        "nosniff"
-                    ],
-                    "Content-Length": [
-                        "52"
+                    "X-Frame-Options": [
+                        "DENY"
                     ],
                     "Allow": [
                         "GET, POST, HEAD, OPTIONS"
                     ],
-                    "X-Frame-Options": [
-                        "DENY"
-                    ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
                     ],
                     "Referrer-Policy": [
                         "same-origin"
                     ],
-                    "Date": [
-                        "Sat, 05 Sep 2026 08:26:14 GMT"
-                    ],
                     "Correlation-ID": [
-                        "401250b049b342b3a8c8b263d362545c"
+                        "6dc8d391866947eda6809f9ad1a3ceae"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:32:29 GMT"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Length": [
+                        "52"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Content-Type": [
+                        "application/json"
                     ]
                 },
                 "body": {

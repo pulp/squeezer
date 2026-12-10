@@ -1,48 +1,76 @@
-interactions:
-- request:
-    body: null
-    headers:
-      Accept:
-      - application/json
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      User-Agent:
-      - Squeezer/0.2.0-dev
-    method: GET
-    uri: http://pulp.example.org/pulp/api/v3/users/?username=test_user&offset=0&limit=1
-  response:
-    body:
-      string: '{"count":1,"next":null,"previous":null,"results":[{"pulp_href":"/pulp/api/v3/users/42/","prn":"prn:auth.user:42","id":42,"username":"test_user","first_name":"Test","last_name":"Unit","email":"test@example.org","is_staff":false,"is_active":true,"date_joined":"2025-07-14T15:26:05.124983Z","groups":[{"name":"test_group2","pulp_href":"/pulp/api/v3/groups/16/","prn":"prn:auth.group:16"}],"hidden_fields":[{"name":"password","is_set":true}]}]}'
-    headers:
-      Access-Control-Expose-Headers:
-      - Correlation-ID
-      Allow:
-      - GET, POST, HEAD, OPTIONS
-      Connection:
-      - keep-alive
-      Content-Length:
-      - '440'
-      Content-Type:
-      - application/json
-      Correlation-ID:
-      - 9453c17425ce42ee9ab15fbf26844a9c
-      Cross-Origin-Opener-Policy:
-      - same-origin
-      Date:
-      - Mon, 14 Jul 2025 15:26:06 GMT
-      Referrer-Policy:
-      - same-origin
-      Server:
-      - nginx/1.22.1
-      Vary:
-      - Accept
-      X-Content-Type-Options:
-      - nosniff
-      X-Frame-Options:
-      - DENY
-    status:
-      code: 200
-      message: OK
-version: 1
+{
+    "version": 1,
+    "interactions": [
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/users/?username=test_user&offset=0&limit=1",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Correlation-ID": [
+                        "8234cd22758140178b138a57affab4f9"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Length": [
+                        "435"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:37:28 GMT"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ]
+                },
+                "body": {
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/users/2/\",\"prn\":\"prn:auth.user:2\",\"id\":2,\"username\":\"test_user\",\"first_name\":\"Test\",\"last_name\":\"Unit\",\"email\":\"test@example.org\",\"is_staff\":false,\"is_active\":true,\"date_joined\":\"2026-12-09T21:37:25.940392Z\",\"groups\":[{\"name\":\"test_group2\",\"pulp_href\":\"/pulp/api/v3/groups/3/\",\"prn\":\"prn:auth.group:3\"}],\"hidden_fields\":[{\"name\":\"password\",\"is_set\":true}]}]}"
+                }
+            }
+        }
+    ]
+}

@@ -8,7 +8,7 @@
                 "body": null,
                 "headers": {
                     "User-Agent": [
-                        "Squeezer/0.4.0-dev"
+                        "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
                         "gzip, deflate"
@@ -27,20 +27,11 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "Vary": [
-                        "Accept"
+                    "Connection": [
+                        "keep-alive"
                     ],
-                    "X-Content-Type-Options": [
-                        "nosniff"
-                    ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
-                    ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "Date": [
-                        "Mon, 01 Jun 2026 12:55:22 GMT"
+                    "Correlation-ID": [
+                        "7becc17834c14a28aba4da2db3d23576"
                     ],
                     "Referrer-Policy": [
                         "same-origin"
@@ -48,27 +39,36 @@
                     "Access-Control-Expose-Headers": [
                         "Correlation-ID"
                     ],
-                    "Correlation-ID": [
-                        "5799bd0188f04705af27d97e7ea9af3c"
-                    ],
                     "X-Frame-Options": [
                         "DENY"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:28:08 GMT"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
                     ],
                     "Allow": [
                         "GET, POST, HEAD, OPTIONS"
                     ],
-                    "Connection": [
-                        "keep-alive"
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Vary": [
+                        "Accept"
                     ],
                     "Server": [
-                        "nginx/1.22.1"
+                        "nginx/1.26.3"
                     ],
                     "Content-Length": [
                         "795"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/artifacts/019e8340-c982-7803-bffc-bbf0e554902b/\",\"prn\":\"prn:core.artifact:019e8340-c982-7803-bffc-bbf0e554902b\",\"pulp_created\":\"2026-06-01T12:55:21.730311Z\",\"pulp_last_updated\":\"2026-06-01T12:55:21.730320Z\",\"file\":\"artifact/6e/2424be673cdf7a6861a873020e8c831677bfef124ce52d66eb93667037b39d\",\"size\":65,\"md5\":null,\"sha1\":null,\"sha224\":\"d47dcd82ce9386f7d2811474dfa86581e6fd9688378690bc49c9ead2\",\"sha256\":\"6e2424be673cdf7a6861a873020e8c831677bfef124ce52d66eb93667037b39d\",\"sha384\":\"24124a6e37591497f591bdebe7a99c5248e243ee11dfc6d97df744ed3aa2f9b75e405360d484635a07d15704ced92806\",\"sha512\":\"4faf576341c327a02d9b7a6ef42240f4c4aa0f2a67177800a8f9748836d3d2ce327dd5e36e17cebe754ca1558a1c663f4c7cd134db021b1d33bbd95814e3d5b9\"}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/artifacts/01a25cb4-e045-7415-a77d-09e7d1a06f36/\",\"prn\":\"prn:core.artifact:01a25cb4-e045-7415-a77d-09e7d1a06f36\",\"pulp_created\":\"2026-12-09T21:28:07.493801Z\",\"pulp_last_updated\":\"2026-12-09T21:28:07.493808Z\",\"file\":\"artifact/6e/2424be673cdf7a6861a873020e8c831677bfef124ce52d66eb93667037b39d\",\"size\":65,\"md5\":null,\"sha1\":null,\"sha224\":\"d47dcd82ce9386f7d2811474dfa86581e6fd9688378690bc49c9ead2\",\"sha256\":\"6e2424be673cdf7a6861a873020e8c831677bfef124ce52d66eb93667037b39d\",\"sha384\":\"24124a6e37591497f591bdebe7a99c5248e243ee11dfc6d97df744ed3aa2f9b75e405360d484635a07d15704ced92806\",\"sha512\":\"4faf576341c327a02d9b7a6ef42240f4c4aa0f2a67177800a8f9748836d3d2ce327dd5e36e17cebe754ca1558a1c663f4c7cd134db021b1d33bbd95814e3d5b9\"}]}"
                 }
             }
         }

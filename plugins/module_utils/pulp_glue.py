@@ -10,8 +10,8 @@ import traceback
 
 from ansible.module_utils.basic import AnsibleModule, env_fallback, missing_required_lib
 
-GLUE_VERSION_SPEC = ">=0.39.5,<0.41"
-GLUE_DEB_VERSION_SPEC = ">=0.4.0,<0.6"
+GLUE_VERSION_SPEC = ">=0.39.5,<0.42"
+GLUE_DEB_VERSION_SPEC = ">=0.5.0,<0.7"
 
 
 def assert_version(spec, version, name):

@@ -11,7 +11,7 @@
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -27,44 +27,44 @@
                     "message": "OK"
                 },
                 "headers": {
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
                     "Cross-Origin-Opener-Policy": [
                         "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Correlation-ID": [
+                        "336f35245a3d4c0fbe7984c6a7c2da7d"
+                    ],
+                    "Content-Length": [
+                        "52"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
                     ],
                     "Vary": [
                         "Accept"
                     ],
                     "Date": [
-                        "Thu, 27 Aug 2026 09:03:14 GMT"
-                    ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
-                    ],
-                    "Access-Control-Expose-Headers": [
-                        "Correlation-ID"
-                    ],
-                    "Content-Length": [
-                        "52"
-                    ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "X-Frame-Options": [
-                        "DENY"
-                    ],
-                    "Correlation-ID": [
-                        "f2ad89a8939d4e4cbcb0c36e7861d7e6"
-                    ],
-                    "X-Content-Type-Options": [
-                        "nosniff"
-                    ],
-                    "Server": [
-                        "nginx/1.22.1"
+                        "Wed, 09 Dec 2026 21:30:01 GMT"
                     ],
                     "Referrer-Policy": [
                         "same-origin"
                     ],
-                    "Connection": [
-                        "keep-alive"
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
                     ]
                 },
                 "body": {

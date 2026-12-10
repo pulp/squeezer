@@ -27,29 +27,32 @@
                     "message": "OK"
                 },
                 "headers": {
-                    "X-Content-Type-Options": [
-                        "nosniff"
-                    ],
-                    "Referrer-Policy": [
+                    "Cross-Origin-Opener-Policy": [
                         "same-origin"
-                    ],
-                    "Content-Type": [
-                        "application/json"
-                    ],
-                    "Vary": [
-                        "Accept"
-                    ],
-                    "X-Frame-Options": [
-                        "DENY"
                     ],
                     "Content-Length": [
                         "52"
                     ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
+                    "Server": [
+                        "nginx/1.26.3"
                     ],
                     "Connection": [
                         "keep-alive"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "Correlation-ID": [
+                        "6aeb5a29da7a408b9536c6aa2597f126"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:30:17 GMT"
                     ],
                     "Allow": [
                         "GET, POST, HEAD, OPTIONS"
@@ -57,14 +60,11 @@
                     "Access-Control-Expose-Headers": [
                         "Correlation-ID"
                     ],
-                    "Correlation-ID": [
-                        "4890cbd2402546178c419ba87b7f9b65"
+                    "Vary": [
+                        "Accept"
                     ],
-                    "Server": [
-                        "nginx/1.22.1"
-                    ],
-                    "Date": [
-                        "Wed, 24 Jun 2026 15:09:30 GMT"
+                    "Referrer-Policy": [
+                        "same-origin"
                     ]
                 },
                 "body": {

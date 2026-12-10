@@ -11,7 +11,7 @@
                         "Squeezer/0.5.0-dev"
                     ],
                     "Accept-Encoding": [
-                        "gzip, deflate, zstd"
+                        "gzip, deflate"
                     ],
                     "Accept": [
                         "application/json"
@@ -27,20 +27,26 @@
                     "message": "OK"
                 },
                 "headers": {
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Correlation-ID": [
+                        "746e0843fc3949e1b2617a28c66831bd"
+                    ],
                     "X-Content-Type-Options": [
                         "nosniff"
                     ],
-                    "Referrer-Policy": [
-                        "same-origin"
+                    "Date": [
+                        "Wed, 09 Dec 2026 21:34:09 GMT"
                     ],
-                    "Cross-Origin-Opener-Policy": [
-                        "same-origin"
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
                     ],
                     "Connection": [
                         "keep-alive"
                     ],
-                    "Allow": [
-                        "GET, POST, HEAD, OPTIONS"
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
                     ],
                     "Content-Length": [
                         "1710"
@@ -48,27 +54,21 @@
                     "X-Frame-Options": [
                         "DENY"
                     ],
-                    "Date": [
-                        "Mon, 24 Aug 2026 09:21:11 GMT"
+                    "Server": [
+                        "nginx/1.26.3"
                     ],
-                    "Correlation-ID": [
-                        "79c8775df4164ac1a1a99d66eb110bb3"
+                    "Referrer-Policy": [
+                        "same-origin"
                     ],
                     "Content-Type": [
                         "application/json"
-                    ],
-                    "Server": [
-                        "nginx/1.22.1"
-                    ],
-                    "Vary": [
-                        "Accept"
                     ],
                     "Access-Control-Expose-Headers": [
                         "Correlation-ID"
                     ]
                 },
                 "body": {
-                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/content/rpm/packages/01a03312-c3a0-731b-9089-9a42fd0256bd/\",\"prn\":\"prn:rpm.package:01a03312-c3a0-731b-9089-9a42fd0256bd\",\"pulp_created\":\"2026-08-24T09:21:02.881291Z\",\"pulp_last_updated\":\"2026-08-24T09:21:02.881301Z\",\"md5\":null,\"sha1\":null,\"sha224\":\"ff4b058f649932d28c49e3067eee16b0fa6163c2aaf5bed98a7ed8c1\",\"sha256\":\"467c73425dcc43ef64dccf50d70fdcdb7e3bba5706c37b534a0f4f043aa7b688\",\"sha384\":\"66eaaee3d1f3b4d7bb07763dbde015ee7322ebe76df11659dab399a1a19f5aefd758df33f76813e4e42ed1e823fd403e\",\"sha512\":\"759e1cc01cfabbbbee6908a2cdd870118e6e85257302fb655eac78ada5100936f7455913792b5a601cfcf6ba31955c135e9ba485c2a7486d8bf5a83eece1a1dc\",\"pulp_labels\":{},\"vuln_report\":null,\"artifact\":\"/pulp/api/v3/artifacts/01a03312-c304-799b-842e-0c617ce8b90b/\",\"name\":\"fox\",\"epoch\":\"0\",\"version\":\"1.1\",\"release\":\"2\",\"arch\":\"noarch\",\"pkgId\":\"467c73425dcc43ef64dccf50d70fdcdb7e3bba5706c37b534a0f4f043aa7b688\",\"checksum_type\":\"sha256\",\"summary\":\"A dummy package of fox\",\"description\":\"A dummy package of fox\",\"url\":\"http://tstrachota.fedorapeople.org\",\"changelogs\":[],\"files\":[[\"\",\"/tmp/\",\"fox.txt\"]],\"requires\":[],\"provides\":[[\"fox\",\"EQ\",\"0\",\"1.1\",\"2\",false]],\"conflicts\":[],\"obsoletes\":[],\"suggests\":[],\"enhances\":[],\"recommends\":[],\"supplements\":[],\"location_base\":\"\",\"location_href\":\"fox-1.1-2.noarch.rpm\",\"rpm_buildhost\":\"smqe-ws15\",\"rpm_group\":\"Internet/Applications\",\"rpm_license\":\"GPLv2\",\"rpm_packager\":\"\",\"rpm_sourcerpm\":\"fox-1.1-2.src.rpm\",\"rpm_vendor\":\"\",\"rpm_header_start\":280,\"rpm_header_end\":1681,\"is_modular\":false,\"size_archive\":292,\"size_installed\":42,\"size_package\":1825,\"time_build\":1331831360,\"time_file\":1787563262,\"signing_keys\":[]}]}"
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/content/rpm/packages/01a25cba-483a-7463-97d6-f2842883d0eb/\",\"prn\":\"prn:rpm.package:01a25cba-483a-7463-97d6-f2842883d0eb\",\"pulp_created\":\"2026-12-09T21:34:01.786853Z\",\"pulp_last_updated\":\"2026-12-09T21:34:01.786860Z\",\"md5\":null,\"sha1\":null,\"sha224\":\"ff4b058f649932d28c49e3067eee16b0fa6163c2aaf5bed98a7ed8c1\",\"sha256\":\"467c73425dcc43ef64dccf50d70fdcdb7e3bba5706c37b534a0f4f043aa7b688\",\"sha384\":\"66eaaee3d1f3b4d7bb07763dbde015ee7322ebe76df11659dab399a1a19f5aefd758df33f76813e4e42ed1e823fd403e\",\"sha512\":\"759e1cc01cfabbbbee6908a2cdd870118e6e85257302fb655eac78ada5100936f7455913792b5a601cfcf6ba31955c135e9ba485c2a7486d8bf5a83eece1a1dc\",\"pulp_labels\":{},\"vuln_report\":null,\"artifact\":\"/pulp/api/v3/artifacts/01a25cba-47cd-705e-8b02-f85eba5eb21c/\",\"name\":\"fox\",\"epoch\":\"0\",\"version\":\"1.1\",\"release\":\"2\",\"arch\":\"noarch\",\"pkgId\":\"467c73425dcc43ef64dccf50d70fdcdb7e3bba5706c37b534a0f4f043aa7b688\",\"checksum_type\":\"sha256\",\"summary\":\"A dummy package of fox\",\"description\":\"A dummy package of fox\",\"url\":\"http://tstrachota.fedorapeople.org\",\"changelogs\":[],\"files\":[[\"\",\"/tmp/\",\"fox.txt\"]],\"requires\":[],\"provides\":[[\"fox\",\"EQ\",\"0\",\"1.1\",\"2\",false]],\"conflicts\":[],\"obsoletes\":[],\"suggests\":[],\"enhances\":[],\"recommends\":[],\"supplements\":[],\"location_base\":\"\",\"location_href\":\"fox-1.1-2.noarch.rpm\",\"rpm_buildhost\":\"smqe-ws15\",\"rpm_group\":\"Internet/Applications\",\"rpm_license\":\"GPLv2\",\"rpm_packager\":\"\",\"rpm_sourcerpm\":\"fox-1.1-2.src.rpm\",\"rpm_vendor\":\"\",\"rpm_header_start\":280,\"rpm_header_end\":1681,\"is_modular\":false,\"size_archive\":292,\"size_installed\":42,\"size_package\":1825,\"time_build\":1331831360,\"time_file\":1796852041,\"signing_keys\":[]}]}"
                 }
             }
         }
