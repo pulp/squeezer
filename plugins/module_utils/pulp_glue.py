@@ -10,7 +10,7 @@ import traceback
 
 from ansible.module_utils.basic import AnsibleModule, env_fallback, missing_required_lib
 
-GLUE_VERSION_SPEC = ">=0.39.5,<0.41"
+GLUE_VERSION_SPEC = ">=0.41.0,<0.43"
 GLUE_DEB_VERSION_SPEC = ">=0.4.0,<0.6"
 
 
@@ -296,7 +296,7 @@ class PulpRemoteAnsibleModule(PulpEntityAnsibleModule):
                     "sock_read_timeout",
                     "max_retries",
                 ]
-                if self.params[key] is not None
+                if self.params.get(key) is not None
             }
         )
         if self.params["remote_username"] is not None:

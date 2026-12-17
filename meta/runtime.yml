@@ -26,6 +26,7 @@ action_groups:
   - file_remote
   - file_repository
   - file_sync
+  - git_remote
   - group
   - purge_tasks
   - python_distribution

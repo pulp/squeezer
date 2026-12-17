@@ -1,0 +1,121 @@
+---
+- hosts: localhost
+  gather_facts: false
+  vars_files:
+    - vars/server.yaml
+  module_defaults: &pulp_module_defaults
+    pulp.squeezer.git_remote: &pulp_connection_details
+      pulp_url: "{{ pulp_url }}"
+      username: "{{ pulp_username }}"
+      password: "{{ pulp_password }}"
+      validate_certs: "{{ pulp_validate_certs | default(true) }}"
+  tasks:
+    - name: Make Git remote absent
+      pulp.squeezer.git_remote:
+        name: test_git_remote
+        state: absent
+
+    - name: Clean openapi cache
+      file:
+        path: "{{ lookup('env', 'XDG_CACHE_HOME') | default('~/.cache') }}/squeezer"
+        state: absent
+
+- hosts: tests
+  gather_facts: false
+  vars_files:
+    - vars/server.yaml
+  module_defaults:
+    <<: *pulp_module_defaults
+  tasks:
+    - name: Create Git remote
+      pulp.squeezer.git_remote:
+        name: test_git_remote
+        url: https://example.org/files.git
+        git_ref: master
+        state: present
+      register: result
+    - name: Verify create Git remote
+      assert:
+        that:
+          - result.changed == true
+          - result.remote.name == "test_git_remote"
+          - result.remote.url == "https://example.org/files.git"
+          - result.remote.git_ref == "master"
+
+    - name: Create Git remote (2nd try)
+      pulp.squeezer.git_remote:
+        name: test_git_remote
+        url: https://example.org/files.git
+        git_ref: master
+        state: present
+      register: result
+    - name: Verify create Git remote (2nd try)
+      assert:
+        that:
+          - result.changed == false
+
+    - name: Modify Git remote
+      pulp.squeezer.git_remote:
+        name: test_git_remote
+        git_ref: HEAD
+        state: present
+      register: result
+    - name: Verify modify Git remote
+      assert:
+        that:
+          - result.changed == true
+          - result.remote.git_ref == "HEAD"
+
+    - name: Modify Git remote (2nd try)
+      pulp.squeezer.git_remote:
+        name: test_git_remote
+        git_ref: HEAD
+        state: present
+      register: result
+    - name: Verify modify Git remote (2nd try)
+      assert:
+        that:
+          - result.changed == false
+
+    - name: List Git remotes
+      pulp.squeezer.git_remote: {}
+      register: result
+    - name: Verify list Git remotes
+      assert:
+        that:
+          - result.changed == false
+          - result.remotes | selectattr('name', 'equalto', 'test_git_remote') | list | length == 1
+
+    - name: Read Git remote
+      pulp.squeezer.git_remote:
+        name: test_git_remote
+      register: result
+    - name: Verify read Git remote
+      assert:
+        that:
+          - result.changed == false
+          - result.remote.name == "test_git_remote"
+          - result.remote.git_ref == "HEAD"
+
+    - name: Delete Git remote
+      pulp.squeezer.git_remote:
+        name: test_git_remote
+        state: absent
+      register: result
+    - name: Verify delete Git remote
+      assert:
+        that:
+          - result.changed == true
+          - not result.remote
+
+    - name: Delete Git remote (2nd try)
+      pulp.squeezer.git_remote:
+        name: test_git_remote
+        state: absent
+      register: result
+    - name: Verify delete Git remote (2nd try)
+      assert:
+        that:
+          - result.changed == false
+
+...

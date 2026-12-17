@@ -22,6 +22,14 @@ options:
       - Name of the remote to synchronize with
     type: str
     required: false
+  remote_type:
+    description:
+      - Type of remote to synchronize with when a remote name is specified.
+    type: str
+    choices:
+      - file
+      - git
+    default: file
   mirror:
     description:
       - Whether to synchronize in mirror mode.
@@ -49,6 +57,15 @@ EXAMPLES = r"""
 - name: Report synched repository version
   debug:
     var: sync_result.repository_version
+
+- name: Sync Git remote into a file repository
+  pulp.squeezer.file_sync:
+    pulp_url: https://pulp.example.org
+    username: admin
+    password: password
+    repository: file_repo_1
+    remote: git_remote_1
+    remote_type: git
 """
 
 RETURN = r"""
@@ -67,7 +84,11 @@ from ansible_collections.pulp.squeezer.plugins.module_utils.pulp_glue import (
 )
 
 try:
-    from pulp_glue.file.context import PulpFileRemoteContext, PulpFileRepositoryContext
+    from pulp_glue.file.context import (
+        PulpFileGitRemoteContext,
+        PulpFileRemoteContext,
+        PulpFileRepositoryContext,
+    )
 
     PULP_GLUE_IMPORT_ERR = None
 except ImportError:
@@ -80,6 +101,7 @@ def main():
         argument_spec={
             "repository": {"required": True},
             "remote": {"required": False},
+            "remote_type": {"choices": ["file", "git"], "default": "file"},
             "mirror": {"type": "bool", "default": False},
             "timeout": {"type": "int", "default": 3600},
         },
@@ -96,7 +118,12 @@ def main():
                     "No remote was specified and none preconfigured on the repository."
                 )
         else:
-            remote_ctx = PulpFileRemoteContext(
+            remote_context_class = (
+                PulpFileGitRemoteContext
+                if module.params["remote_type"] == "git"
+                else PulpFileRemoteContext
+            )
+            remote_ctx = remote_context_class(
                 module.pulp_ctx, entity={"name": module.params["remote"]}
             )
             payload["remote"] = remote_ctx
