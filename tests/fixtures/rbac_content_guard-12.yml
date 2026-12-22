@@ -1,0 +1,76 @@
+{
+    "version": 1,
+    "interactions": [
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/contentguards/core/rbac/?name=test_rbac_content_guard&offset=0&limit=1",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Content-Type": [
+                        "application/json"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Correlation-ID": [
+                        "bb80c6c291f941e8ade1fc21498a9f42"
+                    ],
+                    "Date": [
+                        "Fri, 18 Dec 2026 14:56:01 GMT"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Content-Length": [
+                        "515"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ]
+                },
+                "body": {
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/contentguards/core/rbac/01a289a6-f350-7303-9e4b-7c0c1e0d095d/\",\"prn\":\"prn:core.rbaccontentguard:01a289a6-f350-7303-9e4b-7c0c1e0d095d\",\"pulp_created\":\"2026-12-18T14:55:49.584801Z\",\"pulp_last_updated\":\"2026-12-18T14:55:49.584811Z\",\"name\":\"test_rbac_content_guard\",\"description\":\"RBAC content guard created via ansible\",\"users\":[],\"groups\":[{\"name\":\"test_rbac_group3\",\"pulp_href\":\"/pulp/api/v3/groups/3/\",\"prn\":\"prn:core.group:3\",\"id\":3}]}]}"
+                }
+            }
+        }
+    ]
+}
