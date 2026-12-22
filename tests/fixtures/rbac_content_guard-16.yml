@@ -1,0 +1,150 @@
+{
+    "version": 1,
+    "interactions": [
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/contentguards/core/rbac/?name=test_rbac_content_guard2&offset=0&limit=1",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Date": [
+                        "Fri, 18 Dec 2026 14:56:05 GMT"
+                    ],
+                    "Allow": [
+                        "GET, POST, HEAD, OPTIONS"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Content-Length": [
+                        "657"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Correlation-ID": [
+                        "34b0cca720c8437ab27961efc77fabcc"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ]
+                },
+                "body": {
+                    "string": "{\"count\":1,\"next\":null,\"previous\":null,\"results\":[{\"pulp_href\":\"/pulp/api/v3/contentguards/core/rbac/01a289a7-2ab1-714e-addb-c76d56c66489/\",\"prn\":\"prn:core.rbaccontentguard:01a289a7-2ab1-714e-addb-c76d56c66489\",\"pulp_created\":\"2026-12-18T14:56:03.762083Z\",\"pulp_last_updated\":\"2026-12-18T14:56:03.762093Z\",\"name\":\"test_rbac_content_guard2\",\"description\":null,\"users\":[{\"username\":\"admin\",\"pulp_href\":\"/pulp/api/v3/users/1/\",\"prn\":\"prn:auth.user:1\"}],\"groups\":[{\"name\":\"test_rbac_group3\",\"pulp_href\":\"/pulp/api/v3/groups/3/\",\"prn\":\"prn:core.group:3\",\"id\":3},{\"name\":\"test_rbac_group1\",\"pulp_href\":\"/pulp/api/v3/groups/1/\",\"prn\":\"prn:core.group:1\",\"id\":1}]}]}"
+                }
+            }
+        },
+        {
+            "request": {
+                "method": "GET",
+                "uri": "http://pulp.example.org/pulp/api/v3/contentguards/core/rbac/01a289a7-2ab1-714e-addb-c76d56c66489/list_roles/",
+                "body": null,
+                "headers": {
+                    "User-Agent": [
+                        "Squeezer/0.5.0-dev"
+                    ],
+                    "Accept-Encoding": [
+                        "gzip, deflate"
+                    ],
+                    "Accept": [
+                        "application/json"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Correlation-Id": [
+                        "34b0cca720c8437ab27961efc77fabcc"
+                    ]
+                }
+            },
+            "response": {
+                "status": {
+                    "code": 200,
+                    "message": "OK"
+                },
+                "headers": {
+                    "Vary": [
+                        "Accept"
+                    ],
+                    "Referrer-Policy": [
+                        "same-origin"
+                    ],
+                    "X-Content-Type-Options": [
+                        "nosniff"
+                    ],
+                    "Connection": [
+                        "keep-alive"
+                    ],
+                    "Access-Control-Expose-Headers": [
+                        "Correlation-ID"
+                    ],
+                    "Server": [
+                        "nginx/1.26.3"
+                    ],
+                    "Date": [
+                        "Fri, 18 Dec 2026 14:56:05 GMT"
+                    ],
+                    "Allow": [
+                        "GET, HEAD, OPTIONS"
+                    ],
+                    "Cross-Origin-Opener-Policy": [
+                        "same-origin"
+                    ],
+                    "Content-Length": [
+                        "172"
+                    ],
+                    "X-Frame-Options": [
+                        "DENY"
+                    ],
+                    "Correlation-ID": [
+                        "34b0cca720c8437ab27961efc77fabcc"
+                    ],
+                    "Content-Type": [
+                        "application/json"
+                    ]
+                },
+                "body": {
+                    "string": "{\"roles\":[{\"role\":\"core.rbaccontentguard_owner\",\"users\":[\"admin\"],\"groups\":[]},{\"role\":\"core.rbaccontentguard_downloader\",\"users\":[\"admin\"],\"groups\":[\"test_rbac_group1\"]}]}"
+                }
+            }
+        }
+    ]
+}

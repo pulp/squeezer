@@ -33,6 +33,7 @@ action_groups:
   - python_remote
   - python_repository
   - python_sync
+  - rbac_content_guard
   - repair
   - rpm_distribution
   - rpm_package

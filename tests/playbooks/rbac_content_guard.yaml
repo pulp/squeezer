@@ -1,0 +1,334 @@
+---
+- hosts: "localhost"
+  gather_facts: false
+  vars_files:
+    - "vars/server.yaml"
+  module_defaults: &pulp_module_defaults
+    pulp.squeezer.rbac_content_guard: &pulp_connection_details
+      pulp_url: "{{ pulp_url }}"
+      username: "{{ pulp_username }}"
+      password: "{{ pulp_password }}"
+      validate_certs: "{{ pulp_validate_certs | default(true) }}"
+    pulp.squeezer.api_call:
+      <<: *pulp_connection_details
+    pulp.squeezer.group:
+      <<: *pulp_connection_details
+    pulp.squeezer.user:
+      <<: *pulp_connection_details
+  tasks:
+    - name: "Make content guards absent"
+      pulp.squeezer.rbac_content_guard:
+        name: "{{ item }}"
+        state: "absent"
+      loop:
+        - "test_rbac_content_guard"
+        - "test_rbac_content_guard2"
+    - name: "Make test groups absent"
+      pulp.squeezer.group:
+        group:
+          name: "{{ item }}"
+        state: "absent"
+      loop:
+        - "test_rbac_group1"
+        - "test_rbac_group2"
+        - "test_rbac_group3"
+    - name: "Create test groups"
+      pulp.squeezer.group:
+        group:
+          name: "{{ item }}"
+        state: "present"
+      loop:
+        - "test_rbac_group1"
+        - "test_rbac_group2"
+        - "test_rbac_group3"
+      register: "test_groups"
+    # A group that may download behind every guard shows up in the fields of the guard,
+    # but must neither count as nor be removed as a holder of the role on the guard.
+    - name: "Grant the download role on all content guards to a group"
+      pulp.squeezer.api_call:
+        operation_id: "groups_roles_create"
+        parameters:
+          group_href: "{{ test_groups.results[2].group.pulp_href }}"
+        json_body: '{"role": "core.rbaccontentguard_downloader", "content_object": null}'
+    - name: "Create a test user"
+      pulp.squeezer.user:
+        user:
+          username: "test_rbac_user"
+        state: "present"
+    - name: "Clean openapi cache"
+      file:
+        path: "{{ lookup('env', 'XDG_CACHE_HOME') | default('~/.cache') }}/squeezer"
+        state: "absent"
+
+- hosts: "tests"
+  gather_facts: false
+  vars_files:
+    - "vars/server.yaml"
+  module_defaults:
+    <<: *pulp_module_defaults
+  tasks:
+    - name: "Create content guard"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        description: "RBAC content guard created via ansible"
+        state: "present"
+      register: "result"
+    - name: "Verify create content guard"
+      assert:
+        that:
+          - "result.changed == true"
+          - "result.content_guard.name == 'test_rbac_content_guard'"
+          - "result.content_guard.description == 'RBAC content guard created via ansible'"
+          - "result.content_guard.users | map(attribute='username') | list == ['admin']"
+
+    - name: "Create content guard (2nd try)"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        description: "RBAC content guard created via ansible"
+        state: "present"
+      register: "result"
+    - name: "Verify create content guard (2nd try)"
+      assert:
+        that:
+          - "result.changed == false"
+
+    - name: "Grant the download role to a group"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        groups:
+          - "test_rbac_group1"
+        state: "present"
+      register: "result"
+    - name: "Verify grant the download role to a group"
+      assert:
+        that:
+          - "result.changed == true"
+          - "result.content_guard.groups | map(attribute='name') | sort
+             == ['test_rbac_group1', 'test_rbac_group3']"
+          - "result.content_guard.users | map(attribute='username') | list == ['admin']"
+
+    - name: "Grant the download role to a group (2nd try)"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        groups:
+          - "test_rbac_group1"
+        state: "present"
+      register: "result"
+    - name: "Verify grant the download role to a group (2nd try)"
+      assert:
+        that:
+          - "result.changed == false"
+
+    - name: "Replace the group and grant the download role to a user"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        groups:
+          - "test_rbac_group2"
+        users:
+          - "test_rbac_user"
+        state: "present"
+      register: "result"
+    - name: "Verify replace the group and grant the download role to a user"
+      assert:
+        that:
+          - "result.changed == true"
+          - "result.content_guard.groups | map(attribute='name') | sort
+             == ['test_rbac_group2', 'test_rbac_group3']"
+          - "result.content_guard.users | map(attribute='username') | list == ['test_rbac_user']"
+
+    - name: "Replace the group and grant the download role to a user (2nd try)"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        groups:
+          - "test_rbac_group2"
+        users:
+          - "test_rbac_user"
+        state: "present"
+      register: "result"
+    - name: "Verify replace the group and grant the download role to a user (2nd try)"
+      assert:
+        that:
+          - "result.changed == false"
+
+    - name: "Leave the role assignments untouched"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        state: "present"
+      register: "result"
+    - name: "Verify leave the role assignments untouched"
+      assert:
+        that:
+          - "result.changed == false"
+
+    - name: "Manage only the users"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        users:
+          - "test_rbac_user"
+        state: "present"
+      register: "result"
+    - name: "Verify manage only the users"
+      assert:
+        that:
+          - "result.changed == false"
+          - "result.content_guard.groups | map(attribute='name') | sort
+             == ['test_rbac_group2', 'test_rbac_group3']"
+          - "result.content_guard.users | map(attribute='username') | list == ['test_rbac_user']"
+
+    - name: "Grant the download role to a group that does not exist"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        groups:
+          - "test_rbac_group_missing"
+        state: "present"
+      register: "result"
+      ignore_errors: true
+    - name: "Verify grant the download role to a group that does not exist"
+      assert:
+        that:
+          - "result.failed == true"
+
+    - name: "Revoke the download role from everyone"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        groups: []
+        users: []
+        state: "present"
+      register: "result"
+    - name: "Verify revoke the download role from everyone"
+      assert:
+        that:
+          - "result.changed == true"
+          - "result.content_guard.groups | map(attribute='name') | list == ['test_rbac_group3']"
+          - "result.content_guard.users == []"
+
+    - name: "Revoke the download role from everyone (2nd try)"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        groups: []
+        users: []
+        state: "present"
+      register: "result"
+    - name: "Verify revoke the download role from everyone (2nd try)"
+      assert:
+        that:
+          - "result.changed == false"
+
+    - name: "List content guards"
+      pulp.squeezer.rbac_content_guard: {}
+      register: "result"
+    - name: "Verify list content guards"
+      assert:
+        that:
+          - "result.changed == false"
+          - "result.content_guards | length >= 1"
+
+    - name: "Read content guard"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+      register: "result"
+    - name: "Verify read content guard"
+      assert:
+        that:
+          - "result.changed == false"
+          - "result.content_guard.name == 'test_rbac_content_guard'"
+
+    - name: "Remove description from content guard"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        description: ""
+        state: "present"
+      register: "result"
+    - name: "Verify remove description from content guard"
+      assert:
+        that:
+          - "result.changed == true"
+          - "not result.content_guard.description"
+
+    - name: "Remove description from content guard (2nd try)"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        description: ""
+        state: "present"
+      register: "result"
+    - name: "Verify remove description from content guard (2nd try)"
+      assert:
+        that:
+          - "result.changed == false"
+
+    - name: "Create a second content guard with a group in one go"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard2"
+        groups:
+          - "test_rbac_group1"
+        state: "present"
+      register: "result"
+    - name: "Verify create a second content guard with a group in one go"
+      assert:
+        that:
+          - "result.changed == true"
+          # In check mode, the fields of a new guard cannot know the holders of a role for all
+          # content guards.
+          - "result.content_guard.groups | map(attribute='name') | sort
+             == (['test_rbac_group1'] if ansible_check_mode
+                 else ['test_rbac_group1', 'test_rbac_group3'])"
+          - "result.content_guard.users | map(attribute='username') | list == ['admin']"
+
+    - name: "Create a second content guard with a group in one go (2nd try)"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard2"
+        groups:
+          - "test_rbac_group1"
+        state: "present"
+      register: "result"
+    - name: "Verify create a second content guard with a group in one go (2nd try)"
+      assert:
+        that:
+          - "result.changed == false"
+
+    - name: "Delete content guards"
+      pulp.squeezer.rbac_content_guard:
+        name: "{{ item }}"
+        state: "absent"
+      register: "result"
+      loop:
+        - "test_rbac_content_guard"
+        - "test_rbac_content_guard2"
+    - name: "Verify delete content guards"
+      assert:
+        that:
+          - "result.results | map(attribute='changed') | list == [true, true]"
+          - "result.results | map(attribute='content_guard') | select | list == []"
+
+    - name: "Delete content guard (2nd try)"
+      pulp.squeezer.rbac_content_guard:
+        name: "test_rbac_content_guard"
+        state: "absent"
+      register: "result"
+    - name: "Verify delete content guard (2nd try)"
+      assert:
+        that:
+          - "result.changed == false"
+
+- hosts: "localhost"
+  gather_facts: false
+  vars_files:
+    - "vars/server.yaml"
+  module_defaults:
+    <<: *pulp_module_defaults
+  tasks:
+    - name: "Remove test groups"
+      pulp.squeezer.group:
+        group:
+          name: "{{ item }}"
+        state: "absent"
+      loop:
+        - "test_rbac_group1"
+        - "test_rbac_group2"
+        - "test_rbac_group3"
+    - name: "Remove test user"
+      pulp.squeezer.user:
+        user:
+          username: "test_rbac_user"
+        state: "absent"
+...
