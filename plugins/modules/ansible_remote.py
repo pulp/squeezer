@@ -43,6 +43,11 @@ options:
     description:
       - Sync dependencies for collections specified via requirements file.
     type: bool
+  sync_highest_versions:
+    description:
+      - Number of highest versions to sync per collection. Must be at least 1.
+      - Set to 1 to sync only the highest version. Requires pulp_ansible 0.30.0 or later.
+    type: int
   signed_only:
     description:
       - Sync only collections that have a signature.
@@ -164,16 +169,27 @@ def main():
             "auth_url": {},
             "token": {"no_log": True},
             "sync_dependencies": {"type": "bool"},
+            "sync_highest_versions": {"type": "int"},
             "signed_only": {"type": "bool"},
         },
         required_if=[("state", "present", ["name"]), ("state", "absent", ["name"])],
     ) as module:
         # We need to trick this thing into polymorphism here...
         if module.params["content_type"] == "collection":
+            limit = module.params["sync_highest_versions"]
+            if limit is not None and limit < 1:
+                raise SqueezerException("'sync_highest_versions' must be at least 1.")
             module.context = PulpAnsibleCollectionRemoteContext(module.pulp_ctx)
         else:
             module.context = PulpAnsibleRoleRemoteContext(module.pulp_ctx)
-            for key in ["collections", "auth_url", "token", "sync_dependencies", "signed_only"]:
+            for key in [
+                "collections",
+                "auth_url",
+                "token",
+                "sync_dependencies",
+                "sync_highest_versions",
+                "signed_only",
+            ]:
                 if module.params[key] is not None:
                     raise SqueezerException(f"'{key}' can only be used with collection remotes.")
 
@@ -184,6 +200,7 @@ def main():
                 "auth_url",
                 "token",
                 "sync_dependencies",
+                "sync_highest_versions",
                 "signed_only",
             ]
             if module.params[key] is not None
