@@ -266,4 +266,22 @@
       assert:
         that:
           - result.changed == false
+
+    - name: Reject a nonpositive collection version limit
+      pulp.squeezer.ansible_remote:
+        name: test_ansible_collection_remote
+        sync_highest_versions: 0
+        state: present
+      register: result
+      failed_when: result.msg | default('') != "'sync_highest_versions' must be at least 1."
+
+    - name: Reject a collection version limit on a role remote
+      pulp.squeezer.ansible_remote:
+        name: test_ansible_role_remote
+        content_type: role
+        sync_highest_versions: 1
+        state: present
+      register: result
+      failed_when: >-
+        result.msg | default('') != "'sync_highest_versions' can only be used with collection remotes."
 ...
